@@ -1,0 +1,44 @@
+{E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/Four_Bit_Adder.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/Four_Bit_Adder.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Four_Bit_Adder
+
+Top level modules:
+	Four_Bit_Adder
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/TwoToFour_Decoder.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/TwoToFour_Decoder.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module TwoToFour_Decoder
+
+Top level modules:
+	TwoToFour_Decoder
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/N-bit_ALU.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/N-bit_ALU.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module N_bit_ALU
+
+Top level modules:
+	N_bit_ALU
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/EvenParity.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/EvenParity.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module EvenParity
+
+Top level modules:
+	EvenParity
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/Test.v} {2 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/Test.v}
+** Warning: (vlog-14) Failed to open "E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/AssignmentOne.mpf" specified by the MODELSIM environment variable.
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Test
+
+Top level modules:
+	Test
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/7-Segment_Display.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekOne/Assignmment1/7-Segment_Display.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Seven_Segment_Display
+
+Top level modules:
+	Seven_Segment_Display
+
+} {} {}}

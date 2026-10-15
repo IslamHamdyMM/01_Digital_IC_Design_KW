@@ -1,0 +1,3 @@
+-f E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/qcache/LINT/SEARCH/SIM/vsim_tb_replay_top_modules.arg \
+-L work \
+-voptargs="-assertdebug"

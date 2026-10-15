@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Mar 17 10:39:40 2026
+# Process ID: 59304
+# Current directory: E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Project1-DSP48A1/Project1-DSP48A1.runs/impl_1
+# Command line: vivado.exe -log Spartan6_DSP48A1.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Spartan6_DSP48A1.tcl -notrace
+# Log file: E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Project1-DSP48A1/Project1-DSP48A1.runs/impl_1/Spartan6_DSP48A1.vdi
+# Journal file: E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Project1-DSP48A1/Project1-DSP48A1.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source Spartan6_DSP48A1.tcl -notrace

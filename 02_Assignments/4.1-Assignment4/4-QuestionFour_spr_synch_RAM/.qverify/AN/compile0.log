@@ -1,0 +1,9 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 14:57:06 on Feb 26,2026
+vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/spr_synch_RAM/spr_synch_ram.v -work work 
+-- Compiling module spr_synch_ram
+
+Top level modules:
+	spr_synch_ram
+End time: 14:57:06 on Feb 26,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

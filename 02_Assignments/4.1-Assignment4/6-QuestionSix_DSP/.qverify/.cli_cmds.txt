@@ -1,0 +1,108 @@
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2949
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2950
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2951
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/DSP.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3360
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/qcache/DB/zdb_20 -tool lint -d DSP -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3360
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/qcache/DB/zdb_20 -tool lint -d DSP -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3362
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/qcache/DB/zdb_21 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3573
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3574
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3575
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/DSP.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3781
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/qcache/DB/zdb_23 -tool lint -d DSP -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3781
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/qcache/DB/zdb_23 -tool lint -d DSP -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3783
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/qcache/DB/zdb_24 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3994
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3995
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3996
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/DSP.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 4202
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/qcache/DB/zdb_26 -tool lint -d DSP -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 4202
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/qcache/DB/zdb_26 -tool lint -d DSP -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 4204
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/qcache/DB/zdb_27 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/6-QuestionSix_DSP/lint.db

@@ -1,0 +1,144 @@
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 1701
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 1702
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 1703
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/Sequence_010_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2112
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_13 -tool lint -d Sequence_010_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2112
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_13 -tool lint -d Sequence_010_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2114
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_14 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2325
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2326
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2327
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/Sequence_010_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2533
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_16 -tool lint -d Sequence_010_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2533
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_16 -tool lint -d Sequence_010_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2535
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_17 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2742
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2743
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2744
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/Sequence_010_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2950
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_19 -tool lint -d Sequence_010_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2950
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_19 -tool lint -d Sequence_010_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 2952
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_20 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3159
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3160
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3161
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/Sequence_010_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3367
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_22 -tool lint -d Sequence_010_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3367
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_22 -tool lint -d Sequence_010_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 3369
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010 -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/qcache/DB/zdb_23 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/lint.db

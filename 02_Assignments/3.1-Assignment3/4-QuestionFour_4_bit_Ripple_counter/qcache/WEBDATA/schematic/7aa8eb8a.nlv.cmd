@@ -1,0 +1,1 @@
+TraceHierPath;Four_bit_Ripple_counter;ff3.q_bar,ff3.d,

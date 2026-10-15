@@ -1,0 +1,1 @@
+TraceSignalModule;spr_synch_ram;parity_out,spr_synch_ram,

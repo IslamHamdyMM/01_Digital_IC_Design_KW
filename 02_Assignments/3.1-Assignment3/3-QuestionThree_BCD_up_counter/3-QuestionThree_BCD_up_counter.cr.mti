@@ -1,0 +1,22 @@
+E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/3-QuestionThree_BCD_up_counter/test.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/3-QuestionThree_BCD_up_counter/test.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module test
+
+Top level modules:
+	test
+
+} {} {}} E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/3-QuestionThree_BCD_up_counter/BCD_up_counter.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/3-QuestionThree_BCD_up_counter/BCD_up_counter.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module BCD_up_counter
+
+Top level modules:
+	BCD_up_counter
+
+} {} {}} E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/3-QuestionThree_BCD_up_counter/BCD_up_counter_TB.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/3-QuestionThree_BCD_up_counter/BCD_up_counter_TB.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module BCD_up_counter_TB
+
+Top level modules:
+	BCD_up_counter_TB
+
+} {} {}}

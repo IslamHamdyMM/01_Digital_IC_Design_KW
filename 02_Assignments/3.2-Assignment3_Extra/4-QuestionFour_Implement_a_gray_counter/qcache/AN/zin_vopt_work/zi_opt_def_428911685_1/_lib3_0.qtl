@@ -1,0 +1,89 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dE:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/4-QuestionFour_Implement_a_gray_counter
+Tzi_opt_def_428911685_1
+!s110 1771678983
+VXoMYMf`nk@@lkA0:_@KGo2
+09 12 4 z0in_work Gray_Counter fast 0
+!s96 mlvalmap
+!s102 +cover=f
+!s124 OEM100
+o-suppress 143 -nologo -noclknetalias -nolock -noOptProcessWaits -noinstaliasopt -pslallowseverity -suppress 153 -suppress 3053 -suppress 8884 -suppress 1491 -suppress 8885 -suppress 1127 -suppress 7033 -suppress 3838 -suppress 12003 -suppress 3054 -suppress 2734 -0in_enable_questa_fsm -suppress 2071 -suppress 13408 -suppress 2108 -suppress 2250 -suppress 1272 +cover=f +acc=a -0in_elab -mlvalmap -opt=-optStmt -opt=-optExpr -noStaticExprOpt -L work -work work -mixedansiports -disable_type_sharing
+tCvgOpt 0
+nzi_opt_def_428911685_1
+OL;O;2021.1;73
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/3-QuestionThree_Extend_on_the_previous_counter
+T_opt
+!s110 1771678879
+VA3VQjja^56IcP:ZJOiF?^1
+04 15 4 work Gray_Counter_TB fast 0
+=1-f43909758d86-6999ac9f-23f-342c8
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.6c;65
+R0
+vGray_Counter
+!s110 1771678920
+!i10b 1
+!s100 @CK0F`?Ha[bo0R3IE3PXE3
+IVLA5QG<CiJBz<VMK0f]4R3
+Z2 dE:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/4-QuestionFour_Implement_a_gray_counter
+w1771678824
+8E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/4-QuestionFour_Implement_a_gray_counter/Gray_Counter.v
+FE:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/4-QuestionFour_Implement_a_gray_counter/Gray_Counter.v
+!i122 0
+L0 1 20
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+OL;L;2021.1;73
+r1
+!s85 0
+31
+!s108 1771678919.000000
+!s107 E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/4-QuestionFour_Implement_a_gray_counter/Gray_Counter.v|
+!s90 E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/4-QuestionFour_Implement_a_gray_counter/Gray_Counter.v|-work|work|
+!i113 0
+o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+n@gray_@counter
+vGray_Counter_TB
+!s110 1771678878
+!i10b 1
+!s100 ?BZW`>Dd0TLibd]3b:5DS3
+I@j<VPEG_<e>4::VkzEk=P2
+R3
+R2
+w1771678773
+8Gray_Counter_TB.v
+FGray_Counter_TB.v
+L0 1
+OL;L;10.6c;65
+r1
+!s85 0
+31
+!s108 1771678878.000000
+!s107 Gray_Counter.v|Gray_Counter_TB.v|
+!s90 -reportprogress|300|Gray_Counter_TB.v|Gray_Counter.v|
+!i113 0
+o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+n@gray_@counter_@t@b

@@ -1,0 +1,2130 @@
+>1
+>2
+13
+0:25:zi_dff_o8_i8_5*i1_i8_3*i1
+1:6:zi_dff
+2:1:Q
+3:1:D
+4:3:CLK
+5:2:EN
+6:3:SET
+7:3:RST
+8:2:AL
+9:2:AD
+10:3:AOE
+11:2:OE
+12:4:SRST
+<2
+>3
+2
+0:5:1 7 0
+1:2:0 
+<3
+>4
+e1;
+<4
+>5
+b0<5
+>6
+b11@2d1t0;
+@3t0;
+@4t1;
+@5t1;
+@6t1;
+@7t1;
+@8t1;
+@9t0;
+@10t1;
+@11t1;
+@12t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+6
+0:17:zi_mux_o8_i1_2*i8
+1:6:zi_mux
+2:1:O
+3:1:S
+4:2:D1
+5:2:D0
+<2
+>3
+2
+0:5:1 7 0
+1:2:0 
+<3
+>4
+#1e1;
+<4
+>5
+b0<5
+>6
+b4@2d1t0;
+@3t1;
+@4t0;
+@5t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:16:zi_const_8'b0_o8
+1:13:zi_const_8'b0
+2:1:O
+<2
+>3
+1
+0:5:1 7 0
+<3
+>4
+#2e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:18:zi_oper_29_o1_2*i1
+1:10:zi_oper_29
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+1
+0:2:0 
+<3
+>4
+#3e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t0;
+@4t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:15:zi_assign_o8_i8
+1:9:zi_assign
+2:1:O
+3:1:I
+<2
+>3
+1
+0:5:1 7 0
+<3
+>4
+#4e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+26
+0:19:pipe_reg_1771305960
+1:8:pipe_reg
+2:4:work
+3:79:E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/QuestaLint/pipe_reg.v
+4:7:genblk1
+5:5:32'b1
+6:3:REG
+7:12:32'h53594e43
+8:7:rsttype
+9:5:32'h8
+10:5:WIDTH
+11:2:CE
+12:3:CLK
+13:2:In
+14:3:out
+15:7:reg_out
+16:3:rst
+17:10:zi_rtld_n6
+18:10:zi_rtld_n7
+19:10:zi_rtld_n8
+20:10:zi_rtld_n9
+21:10:zi_rtld_i5
+22:10:zi_rtld_i6
+23:12:zi_rtld_i7_3
+24:12:zi_rtld_i8_6
+25:11:zi_rtld_i10
+<2
+>3
+6
+0:140:10 "scalar signed[31:0]" "<zin_internal>" 0 6 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar signed" "<zin_internal>" 0 2 1 0 0
+1:127:10 "scalar[31:0]" "<zin_internal>" 0 36 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+3:123:10 "scalar[7:0]" "<zin_internal>" 0 4 1 7 "integer[7:0]" "<zin_internal>" 0 10 32 7 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+4:5:1 7 0
+5:2:0 
+<3
+>4
+#5e1b2f3l1.48t0C1B4P3S14E23c3p6v5F0L1T0U0p8v7F0L1T1U0p10v9F0L1T0U0;
+<4
+>5
+b10@11l4knmir1X19T1sit2;
+@12l3knmir1X15T1s@t2;
+@13l2knmir3X20X22X2T3sNsasat3;
+@14l6knmod3X42X1X1S3sasasat3;
+@15l11krd2X17X3S2sNsNr1X43T1sat3;
+@16l5knmir1X16T1sit2;
+@17t4;
+@18t4;
+@19t5;
+@20t5;
+<5
+>6
+b5@13l2x3t3;
+@12l3x2t2;
+@11l4x1t2;
+@16l5x6t2;
+@14l6d1x4t3;
+<6
+>7
+c5
+@21i16l11h1x11 23 5 0 8 0 2 0 9 0 0 24;
+#1@22i17x5 10 8 6 7 3;
+#2@23i18x2 4 7;
+#3@24i19x4 8 9 6 1;
+#4@25i20l42h1x3 6 4 5;
+<7
+<1
+>1
+>2
+13
+0:28:zi_dff_o18_i18_5*i1_i18_3*i1
+1:6:zi_dff
+2:1:Q
+3:1:D
+4:3:CLK
+5:2:EN
+6:3:SET
+7:3:RST
+8:2:AL
+9:2:AD
+10:3:AOE
+11:2:OE
+12:4:SRST
+<2
+>3
+2
+0:6:1 17 0
+1:2:0 
+<3
+>4
+#6e1;
+<4
+>5
+b0<5
+>6
+b11@2d1t0;
+@3t0;
+@4t1;
+@5t1;
+@6t1;
+@7t1;
+@8t1;
+@9t0;
+@10t1;
+@11t1;
+@12t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+6
+0:19:zi_mux_o18_i1_2*i18
+1:6:zi_mux
+2:1:O
+3:1:S
+4:2:D1
+5:2:D0
+<2
+>3
+2
+0:6:1 17 0
+1:2:0 
+<3
+>4
+#7e1;
+<4
+>5
+b0<5
+>6
+b4@2d1t0;
+@3t1;
+@4t0;
+@5t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:18:zi_const_18'b0_o18
+1:14:zi_const_18'b0
+2:1:O
+<2
+>3
+1
+0:6:1 17 0
+<3
+>4
+#8e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:17:zi_assign_o18_i18
+1:9:zi_assign
+2:1:O
+3:1:I
+<2
+>3
+1
+0:6:1 17 0
+<3
+>4
+#9e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+26
+0:18:pipe_reg_538580350
+1:8:pipe_reg
+2:4:work
+3:79:E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/QuestaLint/pipe_reg.v
+4:7:genblk1
+5:5:32'b0
+6:3:REG
+7:12:32'h53594e43
+8:7:rsttype
+9:6:32'h12
+10:5:WIDTH
+11:2:CE
+12:3:CLK
+13:2:In
+14:3:out
+15:7:reg_out
+16:3:rst
+17:10:zi_rtld_n6
+18:10:zi_rtld_n7
+19:10:zi_rtld_n8
+20:10:zi_rtld_n9
+21:10:zi_rtld_i5
+22:10:zi_rtld_i6
+23:12:zi_rtld_i7_3
+24:12:zi_rtld_i8_6
+25:11:zi_rtld_i10
+<2
+>3
+6
+0:140:10 "scalar signed[31:0]" "<zin_internal>" 0 6 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar signed" "<zin_internal>" 0 2 1 0 0
+1:127:10 "scalar[31:0]" "<zin_internal>" 0 36 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+3:126:10 "scalar[17:0]" "<zin_internal>" 0 4 1 7 "integer[17:0]" "<zin_internal>" 0 10 32 17 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+4:6:1 17 0
+5:2:0 
+<3
+>4
+#10e1b2f3l1.48t0C1B4P3S14E23c3p6v5F0L1T0U0p8v7F0L1T1U0p10v9F0L1T0U0;
+<4
+>5
+b10@11l4knmir1X19T1sit2;
+@12l3knmir1X15T1s@t2;
+@13l2knmir3X20X22X2T3sNsasat3;
+@14l6knmod3X42X1X1S3sasasat3;
+@15l11krd2X17X3S2sNsNr1X43T1sat3;
+@16l5knmir1X16T1sit2;
+@17t4;
+@18t4;
+@19t5;
+@20t5;
+<5
+>6
+b5@13l2x3t3;
+@12l3x2t2;
+@11l4x1t2;
+@16l5x6t2;
+@14l6d1x4t3;
+<6
+>7
+c5
+#6@21i16l11x11 23 5 0 8 0 2 0 9 0 0 24;
+#7@22i17x5 10 8 6 7 3;
+#8@23i18x2 4 7;
+#3@24i19x4 8 9 6 1;
+#9@25i20l42h1x3 6 4 3;
+<7
+<1
+>1
+>2
+26
+0:18:pipe_reg_241385043
+1:8:pipe_reg
+2:4:work
+3:79:E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/QuestaLint/pipe_reg.v
+4:7:genblk1
+5:5:32'b1
+6:3:REG
+7:12:32'h53594e43
+8:7:rsttype
+9:6:32'h12
+10:5:WIDTH
+11:2:CE
+12:3:CLK
+13:2:In
+14:3:out
+15:7:reg_out
+16:3:rst
+17:10:zi_rtld_n6
+18:10:zi_rtld_n7
+19:10:zi_rtld_n8
+20:10:zi_rtld_n9
+21:10:zi_rtld_i5
+22:10:zi_rtld_i6
+23:12:zi_rtld_i7_3
+24:12:zi_rtld_i8_6
+25:11:zi_rtld_i10
+<2
+>3
+6
+0:140:10 "scalar signed[31:0]" "<zin_internal>" 0 6 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar signed" "<zin_internal>" 0 2 1 0 0
+1:127:10 "scalar[31:0]" "<zin_internal>" 0 36 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+3:126:10 "scalar[17:0]" "<zin_internal>" 0 4 1 7 "integer[17:0]" "<zin_internal>" 0 10 32 17 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+4:6:1 17 0
+5:2:0 
+<3
+>4
+#11e1b2f3l1.48t0C1B4P3S14E23c3p6v5F0L1T0U0p8v7F0L1T1U0p10v9F0L1T0U0;
+<4
+>5
+b10@11l4knmir1X19T1sit2;
+@12l3knmir1X15T1s@t2;
+@13l2knmir3X20X22X2T3sNsasat3;
+@14l6knmod3X42X1X1S3sasasat3;
+@15l11krd2X17X3S2sNsNr1X43T1sat3;
+@16l5knmir1X16T1sit2;
+@17t4;
+@18t4;
+@19t5;
+@20t5;
+<5
+>6
+b5@13l2x3t3;
+@12l3x2t2;
+@11l4x1t2;
+@16l5x6t2;
+@14l6d1x4t3;
+<6
+>7
+c5
+#6@21i16l11h1x11 23 5 0 8 0 2 0 9 0 0 24;
+#7@22i17x5 10 8 6 7 3;
+#8@23i18x2 4 7;
+#3@24i19x4 8 9 6 1;
+#9@25i20l42h1x3 6 4 5;
+<7
+<1
+>1
+>2
+13
+0:28:zi_dff_o48_i48_5*i1_i48_3*i1
+1:6:zi_dff
+2:1:Q
+3:1:D
+4:3:CLK
+5:2:EN
+6:3:SET
+7:3:RST
+8:2:AL
+9:2:AD
+10:3:AOE
+11:2:OE
+12:4:SRST
+<2
+>3
+2
+0:6:1 47 0
+1:2:0 
+<3
+>4
+#12e1;
+<4
+>5
+b0<5
+>6
+b11@2d1t0;
+@3t0;
+@4t1;
+@5t1;
+@6t1;
+@7t1;
+@8t1;
+@9t0;
+@10t1;
+@11t1;
+@12t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+6
+0:19:zi_mux_o48_i1_2*i48
+1:6:zi_mux
+2:1:O
+3:1:S
+4:2:D1
+5:2:D0
+<2
+>3
+2
+0:6:1 47 0
+1:2:0 
+<3
+>4
+#13e1;
+<4
+>5
+b0<5
+>6
+b4@2d1t0;
+@3t1;
+@4t0;
+@5t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:14:zi_const_0_o48
+1:10:zi_const_0
+2:1:O
+<2
+>3
+1
+0:6:1 47 0
+<3
+>4
+#14e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:17:zi_assign_o48_i48
+1:9:zi_assign
+2:1:O
+3:1:I
+<2
+>3
+1
+0:6:1 47 0
+<3
+>4
+#15e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+26
+0:18:pipe_reg_694293042
+1:8:pipe_reg
+2:4:work
+3:79:E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/QuestaLint/pipe_reg.v
+4:7:genblk1
+5:5:32'b1
+6:3:REG
+7:12:32'h53594e43
+8:7:rsttype
+9:6:32'h30
+10:5:WIDTH
+11:2:CE
+12:3:CLK
+13:2:In
+14:3:out
+15:7:reg_out
+16:3:rst
+17:10:zi_rtld_n6
+18:10:zi_rtld_n7
+19:10:zi_rtld_n8
+20:10:zi_rtld_n9
+21:10:zi_rtld_i5
+22:10:zi_rtld_i6
+23:12:zi_rtld_i7_3
+24:12:zi_rtld_i8_6
+25:11:zi_rtld_i10
+<2
+>3
+6
+0:140:10 "scalar signed[31:0]" "<zin_internal>" 0 6 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar signed" "<zin_internal>" 0 2 1 0 0
+1:127:10 "scalar[31:0]" "<zin_internal>" 0 36 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+3:126:10 "scalar[47:0]" "<zin_internal>" 0 4 1 7 "integer[47:0]" "<zin_internal>" 0 10 32 47 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+4:6:1 47 0
+5:2:0 
+<3
+>4
+#16e1b2f3l1.48t0C1B4P3S14E23c3p6v5F0L1T0U0p8v7F0L1T1U0p10v9F0L1T0U0;
+<4
+>5
+b10@11l4knmir1X19T1sit2;
+@12l3knmir1X15T1s@t2;
+@13l2knmir3X20X22X2T3sNsasat3;
+@14l6knmod3X42X1X1S3sasasat3;
+@15l11krd2X17X3S2sNsNr1X43T1sat3;
+@16l5knmir1X16T1sit2;
+@17t4;
+@18t4;
+@19t5;
+@20t5;
+<5
+>6
+b5@13l2x3t3;
+@12l3x2t2;
+@11l4x1t2;
+@16l5x6t2;
+@14l6d1x4t3;
+<6
+>7
+c5
+#12@21i16l11h1x11 23 5 0 8 0 2 0 9 0 0 24;
+#13@22i17x5 10 8 6 7 3;
+#14@23i18x2 4 7;
+#3@24i19x4 8 9 6 1;
+#15@25i20l42h1x3 6 4 5;
+<7
+<1
+>1
+>2
+13
+0:28:zi_dff_o36_i36_5*i1_i36_3*i1
+1:6:zi_dff
+2:1:Q
+3:1:D
+4:3:CLK
+5:2:EN
+6:3:SET
+7:3:RST
+8:2:AL
+9:2:AD
+10:3:AOE
+11:2:OE
+12:4:SRST
+<2
+>3
+2
+0:6:1 35 0
+1:2:0 
+<3
+>4
+#17e1;
+<4
+>5
+b0<5
+>6
+b11@2d1t0;
+@3t0;
+@4t1;
+@5t1;
+@6t1;
+@7t1;
+@8t1;
+@9t0;
+@10t1;
+@11t1;
+@12t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+6
+0:19:zi_mux_o36_i1_2*i36
+1:6:zi_mux
+2:1:O
+3:1:S
+4:2:D1
+5:2:D0
+<2
+>3
+2
+0:6:1 35 0
+1:2:0 
+<3
+>4
+#18e1;
+<4
+>5
+b0<5
+>6
+b4@2d1t0;
+@3t1;
+@4t0;
+@5t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:14:zi_const_0_o36
+1:10:zi_const_0
+2:1:O
+<2
+>3
+1
+0:6:1 35 0
+<3
+>4
+#19e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:17:zi_assign_o36_i36
+1:9:zi_assign
+2:1:O
+3:1:I
+<2
+>3
+1
+0:6:1 35 0
+<3
+>4
+#20e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+26
+0:19:pipe_reg_1574008761
+1:8:pipe_reg
+2:4:work
+3:79:E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/QuestaLint/pipe_reg.v
+4:7:genblk1
+5:5:32'b1
+6:3:REG
+7:12:32'h53594e43
+8:7:rsttype
+9:6:32'h24
+10:5:WIDTH
+11:2:CE
+12:3:CLK
+13:2:In
+14:3:out
+15:7:reg_out
+16:3:rst
+17:10:zi_rtld_n6
+18:10:zi_rtld_n7
+19:10:zi_rtld_n8
+20:10:zi_rtld_n9
+21:10:zi_rtld_i5
+22:10:zi_rtld_i6
+23:12:zi_rtld_i7_3
+24:12:zi_rtld_i8_6
+25:11:zi_rtld_i10
+<2
+>3
+6
+0:140:10 "scalar signed[31:0]" "<zin_internal>" 0 6 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar signed" "<zin_internal>" 0 2 1 0 0
+1:127:10 "scalar[31:0]" "<zin_internal>" 0 36 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+3:126:10 "scalar[35:0]" "<zin_internal>" 0 4 1 7 "integer[35:0]" "<zin_internal>" 0 10 32 35 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+4:6:1 35 0
+5:2:0 
+<3
+>4
+#21e1b2f3l1.48t0C1B4P3S14E23c3p6v5F0L1T0U0p8v7F0L1T1U0p10v9F0L1T0U0;
+<4
+>5
+b10@11l4knmir1X19T1sit2;
+@12l3knmir1X15T1s@t2;
+@13l2knmir3X20X22X2T3sNsasat3;
+@14l6knmod3X42X1X1S3sasasat3;
+@15l11krd2X17X3S2sNsNr1X43T1sat3;
+@16l5knmir1X16T1sit2;
+@17t4;
+@18t4;
+@19t5;
+@20t5;
+<5
+>6
+b5@13l2x3t3;
+@12l3x2t2;
+@11l4x1t2;
+@16l5x6t2;
+@14l6d1x4t3;
+<6
+>7
+c5
+#17@21i16l11h1x11 23 5 0 8 0 2 0 9 0 0 24;
+#18@22i17x5 10 8 6 7 3;
+#19@23i18x2 4 7;
+#3@24i19x4 8 9 6 1;
+#20@25i20l42h1x3 6 4 5;
+<7
+<1
+>1
+>2
+13
+0:15:zi_dff_o1_10*i1
+1:6:zi_dff
+2:1:Q
+3:1:D
+4:3:CLK
+5:2:EN
+6:3:SET
+7:3:RST
+8:2:AL
+9:2:AD
+10:3:AOE
+11:2:OE
+12:4:SRST
+<2
+>3
+1
+0:2:0 
+<3
+>4
+#22e1;
+<4
+>5
+b0<5
+>6
+b11@2d1t0;
+@3t0;
+@4t0;
+@5t0;
+@6t0;
+@7t0;
+@8t0;
+@9t0;
+@10t0;
+@11t0;
+@12t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+6
+0:14:zi_mux_o1_3*i1
+1:6:zi_mux
+2:1:O
+3:1:S
+4:2:D1
+5:2:D0
+<2
+>3
+1
+0:2:0 
+<3
+>4
+#23e1;
+<4
+>5
+b0<5
+>6
+b4@2d1t0;
+@3t0;
+@4t0;
+@5t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:16:zi_const_1'b0_o1
+1:13:zi_const_1'b0
+2:1:O
+<2
+>3
+1
+0:2:0 
+<3
+>4
+#24e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:15:zi_assign_o1_i1
+1:9:zi_assign
+2:1:O
+3:1:I
+<2
+>3
+1
+0:2:0 
+<3
+>4
+#25e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+25
+0:19:pipe_reg_2030955269
+1:8:pipe_reg
+2:4:work
+3:79:E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/QuestaLint/pipe_reg.v
+4:7:genblk1
+5:5:32'b1
+6:3:REG
+7:12:32'h53594e43
+8:7:rsttype
+9:5:WIDTH
+10:2:CE
+11:3:CLK
+12:2:In
+13:3:out
+14:7:reg_out
+15:3:rst
+16:10:zi_rtld_n6
+17:10:zi_rtld_n7
+18:10:zi_rtld_n8
+19:10:zi_rtld_n9
+20:10:zi_rtld_i5
+21:10:zi_rtld_i6
+22:12:zi_rtld_i7_2
+23:12:zi_rtld_i8_5
+24:11:zi_rtld_i10
+<2
+>3
+5
+0:140:10 "scalar signed[31:0]" "<zin_internal>" 0 6 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar signed" "<zin_internal>" 0 2 1 0 0
+1:127:10 "scalar[31:0]" "<zin_internal>" 0 36 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+3:123:10 "scalar[0:0]" "<zin_internal>" 0 4 1 7 "integer[0:0]" "<zin_internal>" 0 10 32 0 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+4:2:0 
+<3
+>4
+#26e1b2f3l1.48t0C1B4P3S14E23c3p6v5F0L1T0U0p8v7F0L1T1U0p9v5F0L1T0U0;
+<4
+>5
+b10@10l4knmir1X19T1sit2;
+@11l3knmir1X15T1s@t2;
+@12l2knmir3X20X22X2T3sNsasat3;
+@13l6knmod3X42X1X1S3sasasat3;
+@14l11krd2X17X3S2sNsNr1X43T1sat3;
+@15l5knmir1X16T1sit2;
+@16t4;
+@17t4;
+@18t4;
+@19t4;
+<5
+>6
+b5@12l2x3t3;
+@11l3x2t2;
+@10l4x1t2;
+@15l5x6t2;
+@13l6d1x4t3;
+<6
+>7
+c5
+#22@20i16l11h1x11 23 5 0 8 0 2 0 9 0 0 24;
+#23@21i17x5 10 8 6 7 3;
+#24@22i18x2 4 7;
+#3@23i19x4 8 9 6 1;
+#25@24i20l42h1x3 6 4 5;
+<7
+<1
+>1
+>2
+5
+0:19:zi_oper_1_o18_2*i18
+1:9:zi_oper_1
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+1
+0:6:1 17 0
+<3
+>4
+#27e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t0;
+@4t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:19:zi_oper_0_o18_2*i18
+1:9:zi_oper_0
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+1
+0:6:1 17 0
+<3
+>4
+#28e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t0;
+@4t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:16:zi_const_2'b0_o2
+1:13:zi_const_2'b0
+2:1:O
+<2
+>3
+1
+0:5:1 1 0
+<3
+>4
+#29e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:18:zi_oper_16_o1_2*i2
+1:10:zi_oper_16
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+2
+0:2:0 
+1:5:1 1 0
+<3
+>4
+#30e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t1;
+@4t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:16:zi_const_2'b1_o2
+1:13:zi_const_2'b1
+2:1:O
+<2
+>3
+1
+0:5:1 1 0
+<3
+>4
+#31e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:16:zi_const_2'h2_o2
+1:13:zi_const_2'h2
+2:1:O
+<2
+>3
+1
+0:5:1 1 0
+<3
+>4
+#32e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:16:zi_const_2'h3_o2
+1:13:zi_const_2'h3
+2:1:O
+<2
+>3
+1
+0:5:1 1 0
+<3
+>4
+#33e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:21:zi_oper_32_o49_i1_i48
+1:10:zi_oper_32
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+3
+0:6:1 48 0
+1:2:0 
+2:6:1 47 0
+<3
+>4
+#34e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t1;
+@4t2;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:18:zi_const_48'b0_o48
+1:14:zi_const_48'b0
+2:1:O
+<2
+>3
+1
+0:6:1 47 0
+<3
+>4
+#35e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:21:zi_oper_32_o49_i48_i1
+1:10:zi_oper_32
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+3
+0:6:1 48 0
+1:6:1 47 0
+2:2:0 
+<3
+>4
+#36e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t1;
+@4t2;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:19:zi_oper_0_o49_2*i49
+1:9:zi_oper_0
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+1
+0:6:1 48 0
+<3
+>4
+#37e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t0;
+@4t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:19:zi_oper_1_o49_2*i49
+1:9:zi_oper_1
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+1
+0:6:1 48 0
+<3
+>4
+#38e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t0;
+@4t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:20:zi_oper_32_o36_2*i18
+1:10:zi_oper_32
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+2
+0:6:1 35 0
+1:6:1 17 0
+<3
+>4
+#39e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t1;
+@4t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:19:zi_oper_3_o36_2*i36
+1:9:zi_oper_3
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+1
+0:6:1 35 0
+<3
+>4
+#40e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t0;
+@4t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+6
+0:24:zi_oper_32_o48_i12_2*i18
+1:10:zi_oper_32
+2:1:O
+3:2:I1
+4:2:I2
+5:2:I3
+<2
+>3
+3
+0:6:1 47 0
+1:6:1 11 0
+2:6:1 17 0
+<3
+>4
+#41e1;
+<4
+>5
+b0<5
+>6
+b4@2d1t0;
+@3t1;
+@4t2;
+@5t2;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+3
+0:18:zi_const_12'b0_o12
+1:14:zi_const_12'b0
+2:1:O
+<2
+>3
+1
+0:6:1 11 0
+<3
+>4
+#42e1;
+<4
+>5
+b0<5
+>6
+b1@2d1t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+5
+0:22:zi_oper_32_o48_i12_i36
+1:10:zi_oper_32
+2:1:O
+3:2:I1
+4:2:I2
+<2
+>3
+3
+0:6:1 47 0
+1:6:1 11 0
+2:6:1 35 0
+<3
+>4
+#43e1;
+<4
+>5
+b0<5
+>6
+b3@2d1t0;
+@3t1;
+@4t2;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:16:zi_oper_38_o1_i8
+1:10:zi_oper_38
+2:1:O
+3:1:I
+<2
+>3
+2
+0:2:0 
+1:5:1 7 0
+<3
+>4
+#44e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:18:zi_oper_38_o48_i49
+1:10:zi_oper_38
+2:1:O
+3:1:I
+<2
+>3
+2
+0:6:1 47 0
+1:6:1 48 0
+<3
+>4
+#45e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:16:zi_oper_38_o2_i8
+1:10:zi_oper_38
+2:1:O
+3:1:I
+<2
+>3
+2
+0:5:1 1 0
+1:5:1 7 0
+<3
+>4
+#46e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:17:zi_oper_38_o1_i49
+1:10:zi_oper_38
+2:1:O
+3:1:I
+<2
+>3
+2
+0:2:0 
+1:6:1 48 0
+<3
+>4
+#47e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+4
+0:18:zi_oper_38_o12_i18
+1:10:zi_oper_38
+2:1:O
+3:1:I
+<2
+>3
+2
+0:6:1 11 0
+1:6:1 17 0
+<3
+>4
+#48e1;
+<4
+>5
+b0<5
+>6
+b2@2d1t0;
+@3t1;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+229
+0:16:Spartan6_DSP48A1
+1:4:work
+2:87:E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/QuestaLint/Spartan6_DSP48A1.v
+3:5:32'b0
+4:5:A0REG
+5:5:32'b1
+6:5:A1REG
+7:5:B0REG
+8:5:B1REG
+9:16:48'h444952454354
+10:7:B_INPUT
+11:10:CARRYINREG
+12:18:56'h4f504d4f444535
+13:10:CARRYINSEL
+14:11:CARRYOUTREG
+15:4:CREG
+16:4:DREG
+17:4:MREG
+18:9:OPMODEREG
+19:4:PREG
+20:12:32'h53594e43
+21:7:RSTTYPE
+22:14:<zin_internal>
+23:15:\$global_clock 
+24:1:A
+25:6:A0_Pip
+26:6:A1_Pip
+27:8:ABD_Conc
+28:1:B
+29:6:B0_Pip
+30:2:B1
+31:6:B1_Pip
+32:4:BCIN
+33:5:BCOUT
+34:6:BINPUT
+35:1:C
+36:5:C_Pip
+37:7:CARRYIN
+38:8:CARRYOUT
+39:9:CARRYOUTF
+40:3:CEA
+41:3:CEB
+42:3:CEC
+43:9:CECARRYIN
+44:3:CED
+45:3:CEM
+46:8:CEOPMODE
+47:3:CEP
+48:3:CIN
+49:7:CIN_Pip
+50:3:CLK
+51:4:COUT
+52:1:D
+53:5:D_Pip
+54:1:M
+55:7:Mul_Out
+56:11:Mul_Out_Pip
+57:19:Mul_Out_Pip_Etended
+58:6:OPMODE
+59:10:OPMODE_Pip
+60:7:Out_AS1
+61:7:Out_AS2
+62:9:Out_Mux_X
+63:9:Out_Mux_Z
+64:1:P
+65:4:PCIN
+66:5:PCOUT
+67:4:RSTA
+68:4:RSTB
+69:4:RSTC
+70:10:RSTCARRYIN
+71:4:RSTD
+72:4:RSTM
+73:9:RSTOPMODE
+74:4:RSTP
+75:10:zi_rtld_55
+76:10:zi_rtld_56
+77:10:zi_rtld_63
+78:10:zi_rtld_68
+79:10:zi_rtld_73
+80:10:zi_rtld_79
+81:10:zi_rtld_80
+82:10:zi_rtld_87
+83:10:zi_rtld_92
+84:10:zi_rtld_97
+85:11:zi_rtld_108
+86:11:zi_rtld_109
+87:11:zi_rtld_110
+88:11:zi_rtld_111
+89:11:zi_rtld_112
+90:11:zi_rtld_113
+91:11:zi_rtld_122
+92:11:zi_rtld_123
+93:11:zi_rtld_124
+94:11:zi_rtld_125
+95:11:zi_rtld_126
+96:11:zi_rtld_127
+97:11:zi_rtld_141
+98:11:zi_rtld_142
+99:11:zi_rtld_143
+100:11:zi_rtld_149
+101:11:zi_rtld_153
+102:11:zi_rtld_n58
+103:11:zi_rtld_n59
+104:11:zi_rtld_n60
+105:11:zi_rtld_n61
+106:11:zi_rtld_n62
+107:11:zi_rtld_n63
+108:11:zi_rtld_n64
+109:11:zi_rtld_n66
+110:11:zi_rtld_n67
+111:11:zi_rtld_n68
+112:11:zi_rtld_n70
+113:11:zi_rtld_n71
+114:11:zi_rtld_n73
+115:11:zi_rtld_n74
+116:11:zi_rtld_n75
+117:11:zi_rtld_n76
+118:11:zi_rtld_n77
+119:11:zi_rtld_n79
+120:11:zi_rtld_n80
+121:11:zi_rtld_n81
+122:11:zi_rtld_n82
+123:11:zi_rtld_n83
+124:11:zi_rtld_n84
+125:11:zi_rtld_n85
+126:11:zi_rtld_n86
+127:11:zi_rtld_n87
+128:11:zi_rtld_n88
+129:11:zi_rtld_n89
+130:11:zi_rtld_n90
+131:11:zi_rtld_n93
+132:11:zi_rtld_n94
+133:11:zi_rtld_n97
+134:11:zi_rtld_n98
+135:12:zi_rtld_n101
+136:12:zi_rtld_n104
+137:12:zi_rtld_n105
+138:12:zi_rtld_n106
+139:6:A0_REG
+140:6:A1_REG
+141:6:B0_REG
+142:6:B1_REG
+143:5:C_REG
+144:3:CYI
+145:3:CYO
+146:5:D_REG
+147:5:M_REG
+148:10:OPMODE_REG
+149:5:P_REG
+150:13:zi_rip_0_s6_6
+151:13:zi_rip_1_s4_4
+152:13:zi_rip_2_s5_5
+153:13:zi_rip_3_s7_7
+154:14:zi_rip_4_s47_0
+155:13:zi_rip_5_s1_0
+156:13:zi_rip_6_s3_2
+157:14:zi_rip_7_s47_0
+158:15:zi_rip_8_s48_48
+159:15:zi_rip_9_s48_48
+160:15:zi_rip_10_s11_0
+161:11:zi_rtld_i53
+162:11:zi_rtld_i54
+163:14:zi_rtld_i56_31
+164:14:zi_rtld_i57_32
+165:11:zi_rtld_i58
+166:11:zi_rtld_i59
+167:11:zi_rtld_i61
+168:11:zi_rtld_i63
+169:11:zi_rtld_i64
+170:13:zi_rtld_i65_8
+171:14:zi_rtld_i65_33
+172:13:zi_rtld_i66_9
+173:11:zi_rtld_i67
+174:14:zi_rtld_i68_10
+175:14:zi_rtld_i68_34
+176:11:zi_rtld_i69
+177:14:zi_rtld_i70_11
+178:14:zi_rtld_i70_35
+179:11:zi_rtld_i71
+180:14:zi_rtld_i72_12
+181:14:zi_rtld_i72_36
+182:13:zi_rtld_i73_9
+183:11:zi_rtld_i74
+184:11:zi_rtld_i75
+185:13:zi_rtld_i76_8
+186:14:zi_rtld_i76_37
+187:13:zi_rtld_i77_9
+188:11:zi_rtld_i78
+189:14:zi_rtld_i79_10
+190:14:zi_rtld_i79_38
+191:11:zi_rtld_i80
+192:14:zi_rtld_i81_11
+193:14:zi_rtld_i81_39
+194:11:zi_rtld_i82
+195:14:zi_rtld_i83_12
+196:14:zi_rtld_i83_40
+197:13:zi_rtld_i84_9
+198:11:zi_rtld_i85
+199:11:zi_rtld_i86
+200:13:zi_rtld_i88_2
+201:14:zi_rtld_i88_16
+202:14:zi_rtld_i88_41
+203:14:zi_rtld_i88_42
+204:14:zi_rtld_i88_55
+205:14:zi_rtld_i88_56
+206:14:zi_rtld_i88_57
+207:13:zi_rtld_i92_2
+208:14:zi_rtld_i92_16
+209:14:zi_rtld_i92_43
+210:14:zi_rtld_i92_44
+211:14:zi_rtld_i92_55
+212:14:zi_rtld_i92_56
+213:14:zi_rtld_i92_57
+214:11:zi_rtld_i96
+215:11:zi_rtld_i97
+216:12:zi_rtld_i104
+217:15:zi_rtld_i105_19
+218:15:zi_rtld_i105_45
+219:15:zi_rtld_i105_58
+220:15:zi_rtld_i105_59
+221:12:zi_rtld_i106
+222:12:zi_rtld_i107
+223:12:zi_rtld_i108
+224:15:zi_rtld_i109_60
+225:15:zi_rtld_i111_21
+226:15:zi_rtld_i111_61
+227:12:zi_rtld_i113
+228:12:zi_rtld_i114
+<2
+>3
+16
+0:140:10 "scalar signed[31:0]" "<zin_internal>" 0 6 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar signed" "<zin_internal>" 0 2 1 0 0
+1:127:10 "scalar[47:0]" "<zin_internal>" 0 36 1 7 "integer[47:0]" "<zin_internal>" 0 10 32 47 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:127:10 "scalar[55:0]" "<zin_internal>" 0 36 1 7 "integer[55:0]" "<zin_internal>" 0 10 32 55 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+3:127:10 "scalar[31:0]" "<zin_internal>" 0 36 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+4:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+5:126:10 "scalar[17:0]" "<zin_internal>" 0 4 1 7 "integer[17:0]" "<zin_internal>" 0 10 32 17 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+6:126:10 "scalar[47:0]" "<zin_internal>" 0 4 1 7 "integer[47:0]" "<zin_internal>" 0 10 32 47 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+7:126:10 "scalar[35:0]" "<zin_internal>" 0 4 1 7 "integer[35:0]" "<zin_internal>" 0 10 32 35 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+8:123:10 "scalar[7:0]" "<zin_internal>" 0 4 1 7 "integer[7:0]" "<zin_internal>" 0 10 32 7 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+9:5:1 1 0
+10:2:0 
+11:6:1 48 0
+12:6:1 47 0
+13:6:1 17 0
+14:6:1 35 0
+15:6:1 11 0
+<3
+>4
+#49b1f2l1.206t0c14p4v3F0L47T0U0p6v5F0L48T0U0p7v3F0L49T0U0p8v5F0L50T0U0p10v9F0L66T1U0p11v5F0L57T0U0p13v12F0L63T2U0p14v5F0L58T0U0p15v5F0L53T0U0p16v5F0L54T0U0p17v5F0L55T0U0p18v5F0L59T0U0p19v5F0L56T0U0p21v20F0L69T3U0;
+<4
+>5
+b116@23f22t4;
+@24l3knmir2X82X79T2sxsat5;
+@25l73knd1X82S1syr1X125T1sxt5;
+@26l121knd1X125S1syr1X132T1sat5;
+@27l155knd1X161S1sar1X169T1sat6;
+@28l4knmir2X92X69T2sasat5;
+@29l74knd1X98S1syr3X107X3X7T3sasasat5;
+@30l103knd2X114X3S2sasar1X124T1sxt5;
+@31l122knd1X124S1syr2X132X1T2sasat5;
+@32l8knmir1X93T1sat5;
+@33l42knmod1X133S1sat5;
+@34l88knd3X92X1X1S3sasasar1X98T1sxt5;
+@35l6knmir1X85T1sxt6;
+@36l76knd1X85S1syr1X179T1sat6;
+@37l7knmir1X137T1sat4;
+@38l12knmod1X196S1syr1X198T1sat4;
+@39l13knmod1X198S1sat4;
+@40l20knmir2X82X43T2sxsxt4;
+@41l21knmir2X98X26T2sxsxt4;
+@42l22knmir1X85T1sxt4;
+@43l23knmir2X148X48T2sxsxt4;
+@44l24knmir1X83T1sxt4;
+@45l25knmir1X146T1sxt4;
+@46l26knmir1X79T1sxt4;
+@47l27knmir1X202T1sxt4;
+@48l130knd3X137X1X1S3sasasar1X148T1sxt4;
+@49l144knd1X148S1syr2X189X3T2sasat4;
+@50l16knmir11X79X3X1X2X13X26X1X21X2X48X6T11sxsxsxsxsxsxsxsxsxsxsxt4;
+@51l185knd2X189X3S2sasar1X196T1sxt4;
+@52l5knmir2X83X78T2sxsat5;
+@53l75knd1X83S1syr2X107X3T2sasat5;
+@54l10knmod1X153S1sat7;
+@55l129knd1X132S1sar1X146T1sxt7;
+@56l143knd1X146S1syr2X153X9T2sasat7;
+@57l156knd1X162S1sar1X167T1sat6;
+@58l17knmir1X79T1sxt8;
+@59l77knd1X79S1syr6X106X7X25X27X10X13T6sisisasssssit8;
+@60l102knd2X107X3S2sasar1X114T1sat5;
+@61l184knd2X189X3S2sasar1X202T1sxt6;
+@62l157knd5X166X1X1X1X1S5sasasasasar2X189X3T2sasat6;
+@63l158knd5X176X1X1X1X1S5sasasasasar2X189X3T2sasat6;
+@64l11knmod1X202S1syr3X168X10X26T3sasasat6;
+@65l41knmir1X177T1sat6;
+@66l43knmod1X204S1sat6;
+@67l31knmir2X82X43T2sxsxt4;
+@68l32knmir2X98X26T2sxsxt4;
+@69l33knmir1X85T1sxt4;
+@70l37knmir2X148X48T2sxsxt4;
+@71l34knmir1X83T1sxt4;
+@72l35knmir1X146T1sxt4;
+@73l38knmir1X79T1sxt4;
+@74l36knmir1X202T1sxt4;
+@75t9;
+@76t9;
+@77t9;
+@78t9;
+@79t9;
+@80t9;
+@81t9;
+@82t9;
+@83t9;
+@84t9;
+@85t10;
+@86t11;
+@87t11;
+@88t12;
+@89t11;
+@90t11;
+@91t10;
+@92t11;
+@93t11;
+@94t11;
+@95t12;
+@96t11;
+@97t13;
+@98t14;
+@99t14;
+@100t15;
+@101t15;
+@102t10;
+@103t13;
+@104t13;
+@105t13;
+@106t10;
+@107t13;
+@108t10;
+@109t10;
+@110t12;
+@111t10;
+@112t10;
+@113t10;
+@114t12;
+@115t12;
+@116t12;
+@117t12;
+@118t12;
+@119t10;
+@120t12;
+@121t10;
+@122t10;
+@123t10;
+@124t12;
+@125t12;
+@126t12;
+@127t12;
+@128t12;
+@129t10;
+@130t11;
+@131t12;
+@132t11;
+@133t12;
+@134t12;
+@135t10;
+@136t10;
+@137t10;
+@138t14;
+<5
+>6
+b31@24l3x2t5;
+@28l4x6t5;
+@52l5x30t5;
+@35l6x13t6;
+@37l7x15t4;
+@32l8x10t5;
+@54l10d1x32t7;
+@64l11d1x42t6;
+@38l12d1x16t4;
+@39l13d1x17t4;
+@50l16x28t4;
+@58l17x36t8;
+@40l20x18t4;
+@41l21x19t4;
+@42l22x20t4;
+@43l23x21t4;
+@44l24x22t4;
+@45l25x23t4;
+@46l26x24t4;
+@47l27x25t4;
+@67l31x45t4;
+@68l32x46t4;
+@69l33x47t4;
+@71l34x49t4;
+@72l35x50t4;
+@74l36x52t4;
+@70l37x48t4;
+@73l38x51t4;
+@65l41x43t6;
+@33l42d1x11t5;
+@66l43d1x44t6;
+<6
+>7
+c90
+#10@139i149l82x6 12 2 28 18 45 3;
+#11@140i154l125x6 12 3 28 18 45 4;
+#10@141i152l98x6 12 12 28 19 46 7;
+#11@142i153l124x6 12 8 28 19 46 9;
+#16@143i151l85x6 12 13 28 20 47 14;
+#26@144i156l148x6 12 26 28 21 48 27;
+#26@145i157l196x6 12 29 28 21 48 16;
+#11@146i150l83x6 12 30 28 22 49 31;
+#21@147i155l146x6 12 33 28 23 50 34;
+#5@148i148l79x6 12 36 28 24 51 37;
+#16@149i158l202x6 12 39 28 25 52 42;
+#44@150i227x3 6 80 37;
+#44@151i228x3 6 84 37;
+#44@152i229x3 6 86 37;
+#44@153i230x3 6 107 37;
+#45@154i231x3 6 111 110;
+#46@155i232x3 6 53 37;
+#46@156i233x3 6 58 37;
+#45@157i234x3 6 109 108;
+#47@158i235x3 6 113 108;
+#47@159i236x3 6 114 110;
+#48@160i237x3 6 78 30;
+#9@161i159l92h1x3 6 12 6;
+#7@162i160h1x5 10 83 80 81 82;
+#27@163i161x4 8 81 31 7;
+#28@164i162x4 8 82 31 7;
+#9@165i163l107h1x3 6 38 83;
+#7@166i164h1x4 9 85 10 7;
+#9@167i165l114h1x3 6 8 85;
+#25@168i166l137h1x3 6 26 86;
+#13@169i167h1x5 10 96 87 88 95;
+#29@170i168x2 4 54;
+#30@171i169x4 8 87 53 54;
+#14@172i170x2 4 88;
+#13@173i171x5 10 95 89 35 94;
+#31@174i172x2 4 55;
+#30@175i173x4 8 89 53 55;
+#13@176i174x5 10 94 90 42 93;
+#32@177i175x2 4 56;
+#30@178i176x4 8 90 53 56;
+#13@179i177x5 10 93 91 5 92;
+#33@180i178x2 4 57;
+#30@181i179x4 8 91 53 57;
+#14@182i180x2 4 92;
+#15@183i181l166h1x3 6 40 96;
+#13@184i182h1x5 10 106 97 98 105;
+#29@185i183x2 4 59;
+#30@186i184x4 8 97 58 59;
+#14@187i185x2 4 98;
+#13@188i186x5 10 105 99 43 104;
+#31@189i187x2 4 60;
+#30@190i188x4 8 99 58 60;
+#13@191i189x5 10 104 100 42 103;
+#32@192i190x2 4 61;
+#30@193i191x4 8 100 58 61;
+#13@194i192x5 10 103 101 14 102;
+#33@195i193x2 4 62;
+#30@196i194x4 8 101 58 62;
+#14@197i195x2 4 102;
+#15@198i196l176h1x3 6 41 106;
+#13@199i197h1x5 10 112 107 109 111;
+#24@200i198x2 4 63;
+#35@201i201x2 4 66;
+#37@202i203x4 8 68 65 67;
+#38@203i204x4 8 108 64 68;
+#34@204i199x4 8 64 63 41;
+#34@205i200x4 8 65 63 40;
+#36@206i202x4 8 67 66 27;
+#24@207i205x2 4 69;
+#35@208i209x2 4 73;
+#37@209i208x4 8 72 70 71;
+#37@210i211x4 8 110 72 74;
+#34@211i206x4 8 70 69 41;
+#34@212i207x4 8 71 69 40;
+#36@213i210x4 8 74 73 27;
+#15@214i212l189h1x3 6 39 112;
+#23@215i213h1x5 10 115 107 113 114;
+#25@216i214l189h1x3 6 29 115;
+#8@217i215x2 4 75;
+#40@218i218h1x4 8 116 76 77;
+#39@219i216x4 8 76 75 9;
+#39@220i217x4 8 77 75 4;
+#20@221i219l132h1x3 6 33 116;
+#9@222i220l133h1x3 6 11 9;
+#20@223i221l153h1x3 6 32 34;
+#41@224i222h1x5 10 5 78 2 6;
+#42@225i223x2 4 79;
+#43@226i224h1x4 8 35 79 34;
+#25@227i225l198h1x3 6 17 16;
+#15@228i226l204h1x3 6 44 42;
+<7
+<1

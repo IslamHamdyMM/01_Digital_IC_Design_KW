@@ -1,0 +1,15 @@
+>8
+v366
+t9
+c10
+#8 p1364 @zi_oper_24_o1_i1
+#0 p0 @zi_dff_o4_i4_5*i1_i4_3*i1
+#1 p273 @zi_dff_o1_10*i1
+#2 p528 @zi_mux_o4_i1_2*i4
+#3 p690 @zi_const_4'h4_o4
+#4 p814 @zi_oper_14_o1_2*i4
+#5 p970 @zi_const_4'b0_o4
+#6 p1094 @zi_const_4'b1_o4
+#7 p1218 @zi_oper_0_o4_2*i4
+#9 p1495 @BCD_up_counter
+<8

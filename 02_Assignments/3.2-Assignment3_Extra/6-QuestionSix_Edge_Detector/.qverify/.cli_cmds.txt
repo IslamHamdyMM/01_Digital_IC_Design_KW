@@ -1,0 +1,333 @@
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5269
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5270
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5271
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Edge_Detector.v E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Negative_Edge_Detector.v E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Positive_Edge_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5680
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_33 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5680
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_33 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5682
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_34 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5888
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_35 -tool lint -d Positive_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5888
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_35 -tool lint -d Positive_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5890
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_36 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6096
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_37 -tool lint -d Negative_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6096
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_37 -tool lint -d Negative_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6098
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_38 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6312
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_39 -tool lint -d Positive_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6312
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_39 -tool lint -d Positive_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6314
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_40 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6524
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_41 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6524
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_41 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6526
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_42 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6733
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6734
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6735
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Edge_Detector.v E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Negative_Edge_Detector.v E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Positive_Edge_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6941
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_44 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6941
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_44 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6943
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_45 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6949
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6950
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6951
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Edge_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7360
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_47 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7360
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_47 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7362
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_48 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7368
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7369
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7370
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Edge_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7779
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_50 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7779
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_50 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7781
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_51 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 424
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 425
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 426
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Edge_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 835
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_4 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 835
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_4 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 837
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_5 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 5
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlib work
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 6
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vmap work work
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 7
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/share/modeltech/win64/vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Edge_Detector.v E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Negative_Edge_Detector.v E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Positive_Edge_Detector.v -work work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 416
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_1 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 416
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_1 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 418
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_2 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 628
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_6 -tool lint -d Negative_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 628
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_6 -tool lint -d Negative_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 630
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_7 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 840
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_8 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 840
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_8 -tool lint -d Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 842
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_9 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 1048
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .elab.log  -cli -internal -cmd elab -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_10 -tool lint -d Positive_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 1048
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .createnl.log  -cli -internal -cmd create_netlist -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_10 -tool lint -d Positive_Edge_Detector -L work
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False) signal for any gui required action
+
+
+# C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverify_ui_cmds.tcl : 1050
+C:/QFT_2021.1/QFT_2021.1/QFT/V2021.1/win64/bin/qverifyek  -od E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector -l .qlcstatus.log  -cli -internal -cmd qlc_status_update -zdb E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/qcache/DB/zdb_11 -db E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/lint.db

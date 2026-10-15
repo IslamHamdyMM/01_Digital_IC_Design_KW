@@ -1,0 +1,4 @@
+m_allSignalsCdcSignals : 1 , m_preferCdcSignalReporting : 0, m_topModule : Clock_Division_Counter
+
+Module : Clock_Division_Counter
+

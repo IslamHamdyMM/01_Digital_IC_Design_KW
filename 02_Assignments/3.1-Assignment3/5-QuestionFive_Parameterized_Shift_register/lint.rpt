@@ -1,0 +1,91 @@
+====================================================================================================
+Lint Check Report
+Questa Lint  Version 2021.1 4558100 win64 28-Jan-2021
+
+Timestamp            : Thu Feb 19 15:00:20 2026
+Description          : Report for referring checks count, check violations details, and  design information
+Design               : Parameterized_Shift_register
+Database             : E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/5-QuestionFive_Parameterized_Shift_register/lint.db
+Design Quality Score : 100%
+
+Sections:
+   Section 1 : Check Summary
+   Section 2 : Check Details
+   Section 3 : Design Information
+====================================================================================================
+
+
+====================================================================================================
+Section 1 : Check Summary
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+---------------
+| Warning (0) |
+---------------
+
+------------
+| Info (3) |
+------------
+  async_reset_active_high                 : 2
+  multi_ports_in_single_line              : 1
+
+----------------
+| Resolved (0) |
+----------------
+
+
+====================================================================================================
+Section 2 : Check Details
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+
+---------------
+| Warning (0) |
+---------------
+
+
+------------
+| Info (3) |
+------------
+
+Check: async_reset_active_high [Category: Clock] (2)
+       [Message: Asynchronous reset is active high. Reset '<reset>', Module '<module>', File '<file>', Line '<line>'.]
+-----------------------------------------------------------------------------------------------------------------------
+async_reset_active_high: [uninspected] Asynchronous reset is active high. Reset 'aclr', Module 'Parameterized_Shift_register', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/5-QuestionFive_Parameterized_Shift_register/Parameterized_Shift_register.v', Line '15'.
+
+async_reset_active_high: [uninspected] Asynchronous reset is active high. Reset 'aset', Module 'Parameterized_Shift_register', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/5-QuestionFive_Parameterized_Shift_register/Parameterized_Shift_register.v', Line '19'.
+
+
+Check: multi_ports_in_single_line [Category: Rtl Design Style] (1)
+       [Message: Multiple ports are declared in one line. Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------
+multi_ports_in_single_line: [uninspected] Multiple ports are declared in one line. Module 'Parameterized_Shift_register', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/5-QuestionFive_Parameterized_Shift_register/Parameterized_Shift_register.v', Line '8'.
+
+
+
+----------------
+| Resolved (0) |
+----------------
+
+
+
+====================================================================================================
+Section 3 : Design Information
+====================================================================================================
+-----------
+| Summary |
+-----------
+  Register Bits                           : 9
+  Latch Bits                              : 0
+  User-specified Blackboxes               : 0
+  Inferred Blackboxes                     : 0
+  Empty Modules                           : 0
+  Unresolved Modules                      : 0
+  Hierarchical IPs                        : 0
+

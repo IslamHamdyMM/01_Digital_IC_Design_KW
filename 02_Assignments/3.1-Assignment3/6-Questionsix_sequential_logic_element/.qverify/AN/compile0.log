@@ -1,0 +1,9 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 22:52:10 on Feb 19,2026
+vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/6-Questionsix_sequential_logic_element/sequential_logic_element.v -work work 
+-- Compiling module sequential_logic_element
+
+Top level modules:
+	sequential_logic_element
+End time: 22:52:10 on Feb 19,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

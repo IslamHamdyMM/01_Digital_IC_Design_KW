@@ -1,0 +1,3 @@
+-f E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/4-QuestionFour_a_4x4_Synchronous_ROM/qcache/LINT/SEARCH/SIM/vsim_tb_replay_top_modules.arg \
+-L work \
+-voptargs="-assertdebug"

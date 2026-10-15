@@ -1,0 +1,9 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 21:34:04 on Feb 21,2026
+vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/5-QuestionFive_implement_a_parameterized_clock_divider/Parameterized_Clock_Divider.v -work work 
+-- Compiling module Parameterized_Clock_Divider
+
+Top level modules:
+	Parameterized_Clock_Divider
+End time: 21:34:04 on Feb 21,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

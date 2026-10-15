@@ -1,0 +1,1 @@
+TraceHierPath;Negative_Edge_Detector;clk,sig_dly,

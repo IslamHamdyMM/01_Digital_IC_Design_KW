@@ -1,0 +1,1 @@
+TraceSignalModule;spr_synch_ram;addr_port,spr_synch_ram,

@@ -1,0 +1,21 @@
+<LayoutInfo CurrentRTLLayout="Default" version="1">
+ <Layout Type="IDE_pref" Name="Default">
+  <dockareas right="857" left="300" top="0" bottom="243"/>
+  <taborder left="zinflownavigator+zindetails+zincdcdutview+" bottom="transcript+zinmsgviewer+zinlintMsgView+zinlintDesignMetricsView+zinlintDesignInfoView+zinlintMsgStatusHistoryView+zinlintMsgDashboardView+"/>
+  <activetab left="zindetails" bottom="zinlintMsgView" activewindow="zinlintMsgView"/>
+  <window title="Flow Navigator" dock_location="left" y="0" visible="1" x="0" undocked="0" type="zinflownavigator"/>
+  <window title="Details" dock_location="left" y="0" visible="1" x="0" undocked="0" type="zindetails"/>
+  <window title="Design" dock_location="left" y="0" visible="1" x="0" undocked="0" type="zincdcdutview"/>
+  <window dock_location="bottom" y="0" visible="1" x="0" undocked="0" type="transcript"/>
+  <window title="Message Viewer" dock_location="bottom" y="0" visible="1" x="0" undocked="0" type="zinmsgviewer"/>
+  <window title="Lint Checks" dock_location="bottom" y="0" visible="1" x="0" undocked="0" type="zinlintMsgView"/>
+  <window title="Design Metrics" dock_location="bottom" y="0" visible="1" x="0" undocked="0" type="zinlintDesignMetricsView"/>
+  <window title="Design Information" dock_location="bottom" y="0" visible="1" x="0" undocked="0" type="zinlintDesignInfoView"/>
+  <window title="Status History" dock_location="bottom" y="0" visible="1" x="0" undocked="0" type="zinlintMsgStatusHistoryView"/>
+  <window title="Lint Dashboard" dock_location="bottom" y="0" visible="1" x="0" undocked="0" type="zinlintMsgDashboardView"/>
+  <window height="1013" y="-9" visible="1" x="-1" undocked="0" width="1920" type="rtl"/>
+  <window dock_location="center" y="0" visible="1" x="0" undocked="0" type="source"/>
+  <window title="Schematic" dock_location="right" y="0" visible="0" x="0" undocked="0" type="zinschematicview"/>
+  <window title="Lint Summary" dock_location="right" y="0" visible="0" x="0" undocked="0" type="zinlintMsgSummaryView"/>
+ </Layout>
+</LayoutInfo>

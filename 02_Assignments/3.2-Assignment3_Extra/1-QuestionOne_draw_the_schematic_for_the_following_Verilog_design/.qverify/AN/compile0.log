@@ -1,0 +1,9 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 22:51:48 on Feb 23,2026
+vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/1-QuestionOne_draw_the_schematic_for_the_following_Verilog_design/reg_blocking1.v -work work 
+-- Compiling module reg_blocking1
+
+Top level modules:
+	reg_blocking1
+End time: 22:51:48 on Feb 23,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

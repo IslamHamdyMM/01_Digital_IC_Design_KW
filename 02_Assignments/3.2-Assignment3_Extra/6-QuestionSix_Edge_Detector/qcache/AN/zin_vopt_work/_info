@@ -1,0 +1,34 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dE:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector
+Tzi_opt_def_1641239800_1
+!s110 1771714734
+V80?THY@B4DDV^Ald653Mi2
+09 22 4 z0in_work Positive_Edge_Detector fast 0
+!s96 mlvalmap
+!s102 +cover=f
+!s124 OEM100
+o-suppress 143 -nologo -noclknetalias -nolock -noOptProcessWaits -noinstaliasopt -pslallowseverity -suppress 153 -suppress 3053 -suppress 8884 -suppress 1491 -suppress 8885 -suppress 1127 -suppress 7033 -suppress 3838 -suppress 12003 -suppress 3054 -suppress 2734 -0in_enable_questa_fsm -suppress 2071 -suppress 13408 -suppress 2108 -suppress 2250 -suppress 1272 +cover=f +acc=a -0in_elab -mlvalmap -opt=-optStmt -opt=-optExpr -noStaticExprOpt -L work -work work -mixedansiports -disable_type_sharing
+tCvgOpt 0
+nzi_opt_def_1641239800_1
+OL;O;2021.1;73

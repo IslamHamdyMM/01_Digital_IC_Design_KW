@@ -1,0 +1,86 @@
+>1
+>2
+9
+0:15:D_FF_1891575982
+1:4:D_FF
+2:4:work
+3:105:E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/Q5_B_DFF.v
+4:3:clk
+5:1:d
+6:1:q
+7:5:q_bar
+8:4:rstn
+<2
+>3
+1
+0:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+<3
+>4
+e1b2f3l1.18t0;
+<4
+>5
+b5@4l3knt0;
+@5l3knt0;
+@6l4knt0;
+@7l5knt0;
+@8l3knt0;
+<5
+>6
+b5@5l5x2t0;
+@8l5x5t0;
+@4l5x1t0;
+@6l5d1x3t0;
+@7l5d1x4t0;
+<6
+>7
+c0
+<7
+<1
+>1
+>2
+14
+0:23:Four_bit_Ripple_counter
+1:4:work
+2:120:E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/Four_bit_Ripple_counter.v
+3:3:clk
+4:6:clk_q1
+5:6:clk_q2
+6:6:clk_q3
+7:6:clk_q4
+8:3:out
+9:4:rstn
+10:3:ff1
+11:3:ff2
+12:3:ff3
+13:3:ff4
+<2
+>3
+2
+0:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+1:123:10 "scalar[3:0]" "<zin_internal>" 0 4 1 7 "integer[3:0]" "<zin_internal>" 0 10 32 3 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+<3
+>4
+#1b1f2l1.13t0;
+<4
+>5
+b7@3l3knt0;
+@4l6knt0;
+@5l6knt0;
+@6l6knt0;
+@7l6knt0;
+@8l4knt1;
+@9l3knt0;
+<5
+>6
+b3@3x1t0;
+@9x7t0;
+@8d1x6t1;
+<6
+>7
+c4
+@10i11l8x3 7 0 16;
+@11i12l9x3 7 0 16;
+@12i13l10x3 7 0 16;
+@13i14l11x3 7 0 16;
+<7
+<1

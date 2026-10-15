@@ -1,0 +1,82 @@
+====================================================================================================
+Lint Check Report
+Questa Lint  Version 2021.1 4558100 win64 28-Jan-2021
+
+Timestamp            : Sat Feb 21 21:34:16 2026
+Description          : Report for referring checks count, check violations details, and  design information
+Design               : Parameterized_Clock_Divider
+Database             : E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/5-QuestionFive_implement_a_parameterized_clock_divider/lint.db
+Design Quality Score : 100%
+
+Sections:
+   Section 1 : Check Summary
+   Section 2 : Check Details
+   Section 3 : Design Information
+====================================================================================================
+
+
+====================================================================================================
+Section 1 : Check Summary
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+---------------
+| Warning (0) |
+---------------
+
+------------
+| Info (1) |
+------------
+  async_reset_active_high                 : 1
+
+----------------
+| Resolved (0) |
+----------------
+
+
+====================================================================================================
+Section 2 : Check Details
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+
+---------------
+| Warning (0) |
+---------------
+
+
+------------
+| Info (1) |
+------------
+
+Check: async_reset_active_high [Category: Clock] (1)
+       [Message: Asynchronous reset is active high. Reset '<reset>', Module '<module>', File '<file>', Line '<line>'.]
+-----------------------------------------------------------------------------------------------------------------------
+async_reset_active_high: [uninspected] Asynchronous reset is active high. Reset 'rst', Module 'Parameterized_Clock_Divider', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/5-QuestionFive_implement_a_parameterized_clock_divider/Parameterized_Clock_Divider.v', Line '15'.
+
+
+
+----------------
+| Resolved (0) |
+----------------
+
+
+
+====================================================================================================
+Section 3 : Design Information
+====================================================================================================
+-----------
+| Summary |
+-----------
+  Register Bits                           : 2
+  Latch Bits                              : 0
+  User-specified Blackboxes               : 0
+  Inferred Blackboxes                     : 0
+  Empty Modules                           : 0
+  Unresolved Modules                      : 0
+  Hierarchical IPs                        : 0
+

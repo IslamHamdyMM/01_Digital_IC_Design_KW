@@ -1,0 +1,15 @@
+E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/3-QuestionThree_Extend_on_the_previous_counter/Clock_Division_Counter.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/3-QuestionThree_Extend_on_the_previous_counter/Clock_Division_Counter.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Clock_Division_Counter
+
+Top level modules:
+	Clock_Division_Counter
+
+} {} {}} E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/3-QuestionThree_Extend_on_the_previous_counter/Clock_Division_Counter_TB.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/3-QuestionThree_Extend_on_the_previous_counter/Clock_Division_Counter_TB.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Clock_Division_Counter_TB
+
+Top level modules:
+	Clock_Division_Counter_TB
+
+} {} {}}

@@ -1,0 +1,13 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 00:52:06 on Feb 22,2026
+vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Edge_Detector.v E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Negative_Edge_Detector.v E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/6-QuestionSix_Edge_Detector/Positive_Edge_Detector.v -work work 
+-- Compiling module Edge_Detector
+-- Compiling module Negative_Edge_Detector
+-- Compiling module Positive_Edge_Detector
+
+Top level modules:
+	Edge_Detector
+	Negative_Edge_Detector
+	Positive_Edge_Detector
+End time: 00:52:06 on Feb 22,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

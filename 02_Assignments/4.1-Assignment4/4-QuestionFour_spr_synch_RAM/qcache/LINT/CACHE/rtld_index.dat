@@ -1,0 +1,26 @@
+>8
+v366
+t20
+c21
+#8 p1442 @zi_const_0_o32
+#0 p0 @zi_wport_i16_i32_2*i1_o16384
+#1 p213 @zi_rport_i16384_i32_o16
+#2 p389 @zi_dff_o16_i16_5*i1_i16_3*i1
+#3 p668 @zi_latch_o16_i16_3*i1
+#4 p852 @zi_assign_o10_i10
+#5 p984 @zi_mux_o16_i1_2*i16
+#6 p1149 @zi_const_16'b0_o16
+#7 p1277 @zi_mux_o32_i1_2*i32
+#9 p1562 @zi_const_22'b0_o22
+#10 p1690 @zi_oper_32_o32_i22_i10
+#11 p1866 @zi_oper_49_o1_2*i32
+#12 p2025 @zi_const_1023_o32
+#13 p2152 @zi_oper_51_o1_2*i32
+#14 p2311 @zi_oper_25_o1_2*i1
+#15 p2458 @zi_const_32'bx_o32
+#16 p2587 @zi_oper_24_o1_i1
+#17 p2719 @zi_oper_29_o1_2*i1
+#18 p2866 @zi_oper_70_o1_i16
+#19 p3010 @zi_assign_o1_i1
+#20 p3138 @spr_synch_ram
+<8

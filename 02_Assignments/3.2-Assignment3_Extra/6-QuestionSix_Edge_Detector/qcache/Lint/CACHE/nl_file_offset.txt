@@ -1,0 +1,3 @@
+Edge_Detector.aedb:104318
+Positive_Edge_Detector.aedb:113653
+Negative_Edge_Detector.aedb:94871

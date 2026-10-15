@@ -1,0 +1,21 @@
+>8
+v366
+t15
+c16
+#8 p1211 @zi_const_3'h2_o3
+#0 p0 @zi_dff_o4_i4_5*i1_i4_3*i1
+#1 p273 @zi_mux_o4_i1_2*i4
+#2 p435 @zi_const_4'b0_o4
+#3 p559 @zi_const_3'b0_o3
+#4 p683 @zi_oper_16_o1_2*i3
+#5 p839 @zi_const_4'b1_o4
+#6 p963 @zi_const_3'b1_o3
+#7 p1087 @zi_const_4'h2_o4
+#9 p1335 @zi_const_4'h4_o4
+#10 p1459 @zi_const_3'h3_o3
+#11 p1584 @zi_const_4'h8_o4
+#12 p1709 @zi_const_3'h4_o3
+#13 p1834 @zi_const_3'h5_o3
+#14 p1959 @zi_const_3'h6_o3
+#15 p2084 @rom_8x4_sync
+<8

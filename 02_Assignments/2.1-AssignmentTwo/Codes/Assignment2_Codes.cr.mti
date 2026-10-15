@@ -1,0 +1,64 @@
+{E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q4_ latch.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q4_ latch.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Latch
+
+Top level modules:
+	Latch
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q1_N_Bit_Alu_TB2.V} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q1_N_Bit_Alu_TB2.V}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module N_Bit_Alu_tb2_Randomized
+
+Top level modules:
+	N_Bit_Alu_tb2_Randomized
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q5_A_TFF.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q5_A_TFF.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module T_FF
+
+Top level modules:
+	T_FF
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q1_N_Bit_Alu_TB3.V} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q1_N_Bit_Alu_TB3.V}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module N_Bit_Alu_tb3_Randomized
+
+Top level modules:
+	N_Bit_Alu_tb3_Randomized
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q3_Data_Latch_active_low_Clear.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q3_Data_Latch_active_low_Clear.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Data_Latch_active_low_Clear
+
+Top level modules:
+	Data_Latch_active_low_Clear
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q1_N_Bit_ALU.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q1_N_Bit_ALU.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module N_Bit_ALU
+
+Top level modules:
+	N_Bit_ALU
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q5_B_DFF.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q5_B_DFF.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module D_FF
+
+Top level modules:
+	D_FF
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q1_N_Bit_Alu_TB4.V} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q1_N_Bit_Alu_TB4.V}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module N_Bit_Alu_tb4_Randomized
+
+Top level modules:
+	N_Bit_Alu_tb4_Randomized
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q2_N_Bit_ALU_Modified.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2/Codes/Q2_N_Bit_ALU_Modified.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module N_Bit_ALU_Modified
+
+Top level modules:
+	N_Bit_ALU_Modified
+
+} {} {}}

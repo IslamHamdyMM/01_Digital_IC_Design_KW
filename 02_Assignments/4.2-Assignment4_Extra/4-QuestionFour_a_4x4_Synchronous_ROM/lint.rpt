@@ -1,0 +1,82 @@
+====================================================================================================
+Lint Check Report
+Questa Lint  Version 2021.1 4558100 win64 28-Jan-2021
+
+Timestamp            : Fri Feb 27 00:24:39 2026
+Description          : Report for referring checks count, check violations details, and  design information
+Design               : rom_8x4_sync
+Database             : E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/4-QuestionFour_a_4x4_Synchronous_ROM/lint.db
+Design Quality Score : 100%
+
+Sections:
+   Section 1 : Check Summary
+   Section 2 : Check Details
+   Section 3 : Design Information
+====================================================================================================
+
+
+====================================================================================================
+Section 1 : Check Summary
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+---------------
+| Warning (0) |
+---------------
+
+------------
+| Info (1) |
+------------
+  multi_ports_in_single_line              : 1
+
+----------------
+| Resolved (0) |
+----------------
+
+
+====================================================================================================
+Section 2 : Check Details
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+
+---------------
+| Warning (0) |
+---------------
+
+
+------------
+| Info (1) |
+------------
+
+Check: multi_ports_in_single_line [Category: Rtl Design Style] (1)
+       [Message: Multiple ports are declared in one line. Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------
+multi_ports_in_single_line: [uninspected] Multiple ports are declared in one line. Module 'rom_8x4_sync', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/4-QuestionFour_a_4x4_Synchronous_ROM/rom_8x4_sync.v', Line '3'.
+
+
+
+----------------
+| Resolved (0) |
+----------------
+
+
+
+====================================================================================================
+Section 3 : Design Information
+====================================================================================================
+-----------
+| Summary |
+-----------
+  Register Bits                           : 4
+  Latch Bits                              : 0
+  User-specified Blackboxes               : 0
+  Inferred Blackboxes                     : 0
+  Empty Modules                           : 0
+  Unresolved Modules                      : 0
+  Hierarchical IPs                        : 0
+

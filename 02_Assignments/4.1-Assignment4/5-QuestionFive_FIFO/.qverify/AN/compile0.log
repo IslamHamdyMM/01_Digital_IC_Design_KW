@@ -1,0 +1,9 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 14:59:22 on Feb 26,2026
+vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/5-QuestionFive_FIFO/FIFO.v -work work 
+-- Compiling module FIFO
+
+Top level modules:
+	FIFO
+End time: 14:59:22 on Feb 26,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

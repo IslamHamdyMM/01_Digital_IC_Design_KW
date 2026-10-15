@@ -1,0 +1,22 @@
+>8
+v366
+t16
+c17
+#8 p1365 @zi_assign_o2_i2
+#0 p0 @zi_dff_o2_i2_5*i1_i2_3*i1
+#1 p273 @zi_dff_o10_i10_5*i1_i10_3*i1
+#2 p551 @zi_mux_o2_i1_2*i2
+#3 p713 @zi_const_2'b0_o2
+#4 p837 @zi_oper_16_o1_2*i2
+#5 p993 @zi_const_2'b1_o2
+#6 p1117 @zi_const_2'h2_o2
+#7 p1241 @zi_const_2'h3_o2
+#9 p1495 @zi_const_10'b1_o10
+#10 p1622 @zi_oper_0_o10_2*i10
+#11 p1771 @zi_oper_14_o1_2*i2
+#12 p1928 @zi_mux_o1_3*i1
+#13 p2078 @zi_const_1'b1_o1
+#14 p2200 @zi_const_1'b0_o1
+#15 p2322 @zi_assign_o1_i1
+#16 p2450 @Sequence_010_Detector
+<8

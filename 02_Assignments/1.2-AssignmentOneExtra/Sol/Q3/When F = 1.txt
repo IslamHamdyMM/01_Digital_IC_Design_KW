@@ -1,0 +1,1 @@
+F = 1 when A = 0 , B = 1 and C = 1 we can see this in the output waveform

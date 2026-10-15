@@ -1,0 +1,26 @@
+>8
+v366
+t20
+c21
+#8 p1493 @zi_oper_0_o4_2*i4
+#0 p0 @zi_dff_o4_i4_5*i1_i4_3*i1
+#1 p273 @zi_dff_o1_10*i1
+#2 p528 @zi_dff_o2_i2_5*i1_i2_3*i1
+#3 p803 @zi_mux_o4_i1_2*i4
+#4 p965 @zi_const_4'h4_o4
+#5 p1089 @zi_oper_14_o1_2*i4
+#6 p1245 @zi_const_4'b0_o4
+#7 p1369 @zi_const_4'b1_o4
+#9 p1639 @zi_oper_24_o1_i1
+#10 p1770 @zi_mux_o2_i1_2*i2
+#11 p1933 @zi_const_2'b1_o2
+#12 p2058 @zi_oper_14_o1_2*i2
+#13 p2215 @zi_const_2'b0_o2
+#14 p2340 @zi_oper_0_o2_2*i2
+#15 p2487 @zi_mux_o1_3*i1
+#16 p2637 @zi_const_1'b0_o1
+#17 p2759 @zi_oper_14_o1_2*i1
+#18 p2906 @zi_const_1'b1_o1
+#19 p3028 @zi_oper_0_o1_2*i1
+#20 p3172 @Clock_Division_Counter
+<8

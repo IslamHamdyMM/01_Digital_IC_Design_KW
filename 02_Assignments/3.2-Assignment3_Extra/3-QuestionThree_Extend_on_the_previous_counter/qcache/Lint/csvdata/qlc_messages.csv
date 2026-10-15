@@ -1,0 +1,6 @@
+Index@CheckId@Status@Category@DesignCategory@Severity@FileId@Module@ArgList@ClusterInfo@OldRtlId
+1403b9fd@0@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"Clock_Division_Counter"@"0:6#1:5#2:Clock_Division_Counter#3:Clock_Division_Counter.v#"@"0"@""
+461a8192@1@uninspected@Clock@Implementation@Info@0@"Clock_Division_Counter"@"0:Rst#1:Clock_Division_Counter#2:Clock_Division_Counter.v#"@"0"@""
+35a2f11a@2@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"Clock_Division_Counter"@"0:Clock_Division_Counter#1:Clock_Division_Counter.v#"@"1"@""
+35a2f11a_1@2@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"Clock_Division_Counter"@"0:Clock_Division_Counter#1:Clock_Division_Counter.v#"@"-1"@""
+

@@ -1,0 +1,96 @@
+====================================================================================================
+Lint Check Report
+Questa Lint  Version 2021.1 4558100 win64 28-Jan-2021
+
+Timestamp            : Thu Feb 19 22:52:17 2026
+Description          : Report for referring checks count, check violations details, and  design information
+Design               : sequential_logic_element
+Database             : E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/6-Questionsix_sequential_logic_element/lint.db
+Design Quality Score : 98.3%
+
+Sections:
+   Section 1 : Check Summary
+   Section 2 : Check Details
+   Section 3 : Design Information
+====================================================================================================
+
+
+====================================================================================================
+Section 1 : Check Summary
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+---------------
+| Warning (2) |
+---------------
+  multi_driven_signal                     : 1
+  reset_set_non_const_assign              : 1
+
+------------
+| Info (1) |
+------------
+  multi_ports_in_single_line              : 1
+
+----------------
+| Resolved (0) |
+----------------
+
+
+====================================================================================================
+Section 2 : Check Details
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+
+---------------
+| Warning (2) |
+---------------
+
+Check: multi_driven_signal [Category: Simulation] (1)
+       [Message: Net has multiple drivers. Signal '<signal>', Module '<module>', File '<file>', Line '<line>'.]
+----------------------------------------------------------------------------------------------------------------
+multi_driven_signal: [uninspected] Net has multiple drivers. Signal 'Q', Module 'sequential_logic_element', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/6-Questionsix_sequential_logic_element/sequential_logic_element.v', Line '13'.
+
+
+Check: reset_set_non_const_assign [Category: Reset] (1)
+       [Message: Signal is assigned non-constant value under set/reset condition. Signal '<signal>', Module '<module>', File '<file>', Line '<line>'.]
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+reset_set_non_const_assign: [uninspected] Signal is assigned non-constant value under set/reset condition. Signal 'Q', Module 'sequential_logic_element', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/6-Questionsix_sequential_logic_element/sequential_logic_element.v', Line '8'. [RTL ID:343c160d_00200]
+
+
+
+------------
+| Info (1) |
+------------
+
+Check: multi_ports_in_single_line [Category: Rtl Design Style] (1)
+       [Message: Multiple ports are declared in one line. Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------
+multi_ports_in_single_line: [uninspected] Multiple ports are declared in one line. Module 'sequential_logic_element', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/6-Questionsix_sequential_logic_element/sequential_logic_element.v', Line '3'.
+
+
+
+----------------
+| Resolved (0) |
+----------------
+
+
+
+====================================================================================================
+Section 3 : Design Information
+====================================================================================================
+-----------
+| Summary |
+-----------
+  Register Bits                           : 1
+  Latch Bits                              : 1
+  User-specified Blackboxes               : 0
+  Inferred Blackboxes                     : 0
+  Empty Modules                           : 0
+  Unresolved Modules                      : 0
+  Hierarchical IPs                        : 0
+

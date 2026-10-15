@@ -1,0 +1,8 @@
+Index@CheckId@Status@Category@DesignCategory@Severity@FileId@Module@ArgList@ClusterInfo@OldRtlId
+632480f6@0@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"Four_bit_Ripple_counter"@"0:Four_bit_Ripple_counter#1:Four_bit_Ripple_counter.v#"@"0"@""
+57ce5f49@0@uninspected@Rtl Design Style@Rtl Design Style@Info@1@"D_FF"@"0:D_FF#1:Q5_B_DFF.v#"@"0"@""
+f48f067c@1@uninspected@Connectivity@Implementation@Info@0@"Four_bit_Ripple_counter"@"0:ff1#1:out#2:out#3:Four_bit_Ripple_counter#4:Four_bit_Ripple_counter.v#"@""@""
+3dbb1d71@1@uninspected@Connectivity@Implementation@Info@0@"Four_bit_Ripple_counter"@"0:ff2#1:out#2:out#3:Four_bit_Ripple_counter#4:Four_bit_Ripple_counter.v#"@""@""
+7aa8eb8a@1@uninspected@Connectivity@Implementation@Info@0@"Four_bit_Ripple_counter"@"0:ff3#1:out#2:out#3:Four_bit_Ripple_counter#4:Four_bit_Ripple_counter.v#"@""@""
+74a22d2a@1@uninspected@Connectivity@Implementation@Info@0@"Four_bit_Ripple_counter"@"0:ff4#1:out#2:out#3:Four_bit_Ripple_counter#4:Four_bit_Ripple_counter.v#"@""@""
+

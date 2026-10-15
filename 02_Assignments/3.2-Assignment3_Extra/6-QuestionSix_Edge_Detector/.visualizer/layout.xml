@@ -1,0 +1,22 @@
+<LayoutInfo version="1" CurrentRTLLayout="Default">
+ <Layout Type="IDE_pref" Name="Default">
+  <dockareas top="0" right="1086" left="300" bottom="243"/>
+  <taborder left="zinflownavigator+zincdcdutview+" bottom="transcript+zinmsgviewer+zinlintMsgView+zinlintDesignMetricsView+zinlintDesignInfoView+zinlintMsgStatusHistoryView+zinlintMsgDashboardView+"/>
+  <activetab left="zincdcdutview" bottom="zinlintMsgView" activewindow="zinlintMsgView"/>
+  <window visible="1" undocked="0" type="zinflownavigator" x="0" dock_location="left" y="0" title="Flow Navigator"/>
+  <window visible="1" undocked="0" type="zincdcdutview" x="0" dock_location="left" y="0" title="Design"/>
+  <window visible="1" undocked="0" type="transcript" x="0" dock_location="bottom" y="0"/>
+  <window visible="1" undocked="0" type="zinmsgviewer" x="0" dock_location="bottom" y="0" title="Message Viewer"/>
+  <window visible="1" undocked="0" type="zinlintMsgView" x="0" dock_location="bottom" y="0" title="Lint Checks"/>
+  <window visible="1" undocked="0" type="zinlintDesignMetricsView" x="0" dock_location="bottom" y="0" title="Design Metrics"/>
+  <window visible="1" undocked="0" type="zinlintDesignInfoView" x="0" dock_location="bottom" y="0" title="Design Information"/>
+  <window visible="1" undocked="0" type="zinlintMsgStatusHistoryView" x="0" dock_location="bottom" y="0" title="Status History"/>
+  <window visible="1" undocked="0" type="zinlintMsgDashboardView" x="0" dock_location="bottom" y="0" title="Lint Dashboard"/>
+  <window visible="1" height="1013" width="1920" undocked="0" type="rtl" x="-1" y="-9"/>
+  <window visible="0" undocked="0" type="source" x="0" dock_location="center" y="0"/>
+  <window visible="0" id="1" undocked="0" type="source" x="0" dock_location="center" y="0"/>
+  <window visible="1" id="2" undocked="0" type="source" x="0" dock_location="center" y="0"/>
+  <window visible="0" undocked="0" type="zinschematicview" x="0" dock_location="right" y="0" title="Schematic"/>
+  <window visible="0" undocked="0" type="zinlintMsgSummaryView" x="0" dock_location="right" y="0" title="Lint Summary"/>
+ </Layout>
+</LayoutInfo>

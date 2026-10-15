@@ -1,0 +1,97 @@
+====================================================================================================
+Lint Check Report
+Questa Lint  Version 2021.1 4558100 win64 28-Jan-2021
+
+Timestamp            : Thu Feb 19 13:34:43 2026
+Description          : Report for referring checks count, check violations details, and  design information
+Design               : Four_bit_Ripple_counter
+Database             : E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/lint.db
+Design Quality Score : 100%
+
+Sections:
+   Section 1 : Check Summary
+   Section 2 : Check Details
+   Section 3 : Design Information
+====================================================================================================
+
+
+====================================================================================================
+Section 1 : Check Summary
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+---------------
+| Warning (0) |
+---------------
+
+------------
+| Info (6) |
+------------
+  re_entrant_output                       : 4
+  multi_ports_in_single_line              : 2
+
+----------------
+| Resolved (0) |
+----------------
+
+
+====================================================================================================
+Section 2 : Check Details
+====================================================================================================
+-------------
+| Error (0) |
+-------------
+
+
+---------------
+| Warning (0) |
+---------------
+
+
+------------
+| Info (6) |
+------------
+
+Check: re_entrant_output [Category: Connectivity] (4)
+       [Message: Instance has a path connecting an output port to an input port. Instance '<instance>', Output signal '<signal1>', Input Signal '<signal2>', Module '<module>', File '<file>', Line '<line>'.]
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+re_entrant_output: [uninspected] Instance has a path connecting an output port to an input port. Instance 'ff1', Output signal 'out', Input Signal 'out', Module 'Four_bit_Ripple_counter', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/Four_bit_Ripple_counter.v', Line '8'.
+
+re_entrant_output: [uninspected] Instance has a path connecting an output port to an input port. Instance 'ff2', Output signal 'out', Input Signal 'out', Module 'Four_bit_Ripple_counter', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/Four_bit_Ripple_counter.v', Line '9'.
+
+re_entrant_output: [uninspected] Instance has a path connecting an output port to an input port. Instance 'ff3', Output signal 'out', Input Signal 'out', Module 'Four_bit_Ripple_counter', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/Four_bit_Ripple_counter.v', Line '10'.
+
+re_entrant_output: [uninspected] Instance has a path connecting an output port to an input port. Instance 'ff4', Output signal 'out', Input Signal 'out', Module 'Four_bit_Ripple_counter', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/Four_bit_Ripple_counter.v', Line '11'.
+
+
+Check: multi_ports_in_single_line [Category: Rtl Design Style] (2)
+       [Message: Multiple ports are declared in one line. Module '<module>', File '<file>', Line '<line>'.]
+------------------------------------------------------------------------------------------------------------
+multi_ports_in_single_line: [uninspected] Multiple ports are declared in one line. Module 'Four_bit_Ripple_counter', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/Four_bit_Ripple_counter.v', Line '3'.
+
+multi_ports_in_single_line: [uninspected] Multiple ports are declared in one line. Module 'D_FF', File 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/Q5_B_DFF.v', Line '3'.
+
+
+
+----------------
+| Resolved (0) |
+----------------
+
+
+
+====================================================================================================
+Section 3 : Design Information
+====================================================================================================
+-----------
+| Summary |
+-----------
+  Register Bits                           : 8
+  Latch Bits                              : 0
+  User-specified Blackboxes               : 0
+  Inferred Blackboxes                     : 0
+  Empty Modules                           : 0
+  Unresolved Modules                      : 0
+  Hierarchical IPs                        : 0
+

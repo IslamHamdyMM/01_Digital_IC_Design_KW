@@ -1,0 +1,1 @@
+The comparator can be implemented using a single 3-input NOR gate, since NOR outputs 1 only when all inputs are 0.

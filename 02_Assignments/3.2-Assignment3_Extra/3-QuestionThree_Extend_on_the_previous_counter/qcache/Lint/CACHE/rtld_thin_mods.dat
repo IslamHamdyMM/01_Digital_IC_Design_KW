@@ -1,0 +1,45 @@
+>1
+>2
+11
+0:22:Clock_Division_Counter
+1:4:work
+2:136:E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/3-QuestionThree_Extend_on_the_previous_counter/Clock_Division_Counter.v
+3:3:CLK
+4:12:Clk_div2_out
+5:12:Clk_div4_out
+6:13:Clk_div10_out
+7:3:Rst
+8:19:toggle_counter_div2
+9:19:toggle_counter_div4
+10:20:toggle_counter_div10
+<2
+>3
+3
+0:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+1:123:10 "scalar[1:0]" "<zin_internal>" 0 4 1 7 "integer[1:0]" "<zin_internal>" 0 10 32 1 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:123:10 "scalar[3:0]" "<zin_internal>" 0 4 1 7 "integer[3:0]" "<zin_internal>" 0 10 32 3 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+<3
+>4
+b1f2l1.51t0;
+<4
+>5
+b8@3l3knt0;
+@4l4knt0;
+@5l4knt0;
+@6l4knt0;
+@7l3knt0;
+@8l9knt0;
+@9l8knt1;
+@10l7knt2;
+<5
+>6
+b5@3x1t0;
+@7x5t0;
+@6d1x4t0;
+@5d1x3t0;
+@4d1x2t0;
+<6
+>7
+c0
+<7
+<1

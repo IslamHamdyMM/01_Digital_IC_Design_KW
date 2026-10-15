@@ -1,0 +1,9 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 17:01:18 on Feb 28,2026
+vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/1-QuestionOne_TeslaFSM/Control_Unit.v -work work 
+-- Compiling module Control_Unit
+
+Top level modules:
+	Control_Unit
+End time: 17:01:18 on Feb 28,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

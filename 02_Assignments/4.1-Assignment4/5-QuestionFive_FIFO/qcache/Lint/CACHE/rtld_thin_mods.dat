@@ -1,0 +1,65 @@
+>1
+>2
+21
+0:4:FIFO
+1:4:work
+2:85:E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/5-QuestionFive_FIFO/FIFO.v
+3:7:32'h200
+4:10:FIFO_DEPTH
+5:6:32'h10
+6:10:FIFO_WIDTH
+7:5:32'h9
+8:3:PTR
+9:5:clk_a
+10:5:clk_b
+11:5:din_a
+12:6:dout_b
+13:5:empty
+14:4:full
+15:3:mem
+16:10:rd_counter
+17:5:ren_b
+18:3:rst
+19:5:wen_a
+20:10:wr_counter
+<2
+>3
+5
+0:140:10 "scalar signed[31:0]" "<zin_internal>" 0 6 1 7 "integer[31:0]" "<zin_internal>" 0 10 32 31 0 7 "scalar signed" "<zin_internal>" 0 2 1 0 0
+1:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:126:10 "scalar[15:0]" "<zin_internal>" 0 4 1 7 "integer[15:0]" "<zin_internal>" 0 10 32 15 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+3:224:10 "scalar[511:0][15:0]" "<zin_internal>" 0 0 1 7 "integer[511:0]" "<zin_internal>" 0 10 32 511 0 10 "scalar[15:0]" "<zin_internal>" 0 4 1 7 "integer[15:0]" "<zin_internal>" 0 10 32 15 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+4:123:10 "scalar[9:0]" "<zin_internal>" 0 4 1 7 "integer[9:0]" "<zin_internal>" 0 10 32 9 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+<3
+>4
+b1f2l1.46t0c3p4v3F0L4T0U0p6v5F0L3T0U0p8v7F0L5T0U0;
+<4
+>5
+b12@9l8knt1;
+@10l8knt1;
+@11l7knt2;
+@12l9knt2;
+@13l10knt1;
+@14l10knt1;
+@15l15knt3;
+@16l12knt4;
+@17l8knt1;
+@18l8knt1;
+@19l8knt1;
+@20l12knt4;
+<5
+>6
+b9@11x3t2;
+@19x11t1;
+@17x9t1;
+@9x1t1;
+@10x2t1;
+@18x10t1;
+@12d1x4t2;
+@14d1x6t1;
+@13d1x5t1;
+<6
+>7
+c0
+<7
+<1

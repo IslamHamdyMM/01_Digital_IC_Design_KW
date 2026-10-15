@@ -1,0 +1,14 @@
+>8
+v366
+t8
+c9
+#8 p1266 @Gray_Counter
+#0 p0 @zi_dff_o2_i2_5*i1_i2_3*i1
+#1 p273 @zi_mux_o2_i1_2*i2
+#2 p435 @zi_const_2'b0_o2
+#3 p559 @zi_const_2'b1_o2
+#4 p683 @zi_oper_0_o2_2*i2
+#5 p829 @zi_oper_70_o1_i2
+#6 p970 @zi_oper_32_o2_2*i1
+#7 p1126 @zi_oper_38_o1_i2
+<8

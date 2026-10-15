@@ -1,0 +1,8 @@
+E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/Sequence_010_Detector_tb.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/2-QuestionTwo_Sequence_Detector_010/Sequence_010_Detector_tb.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Sequence_010_Detector_tb
+
+Top level modules:
+	Sequence_010_Detector_tb
+
+} {} {}}

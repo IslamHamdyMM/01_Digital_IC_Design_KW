@@ -1,0 +1,18 @@
+>8
+v366
+t12
+c13
+#8 p1464 @zi_const_30'b0_o30
+#0 p0 @zi_dff_o18_i18_5*i1_i18_3*i1
+#1 p277 @zi_dff_o48_i48_5*i1_i48_3*i1
+#2 p556 @zi_select_o18_i1_i18_i1_i18
+#3 p746 @zi_oper_24_o1_i1
+#4 p877 @zi_const_18'b0_o18
+#5 p1005 @zi_select_o48_i1_i48_i1_i48
+#6 p1195 @zi_const_0_o48
+#7 p1315 @zi_oper_0_o18_2*i18
+#9 p1592 @zi_oper_32_o48_i30_i18
+#10 p1768 @zi_oper_3_o48_2*i48
+#11 p1918 @zi_oper_0_o48_2*i48
+#12 p2068 @DSP
+<8

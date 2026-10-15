@@ -1,0 +1,5 @@
+Index@CheckId@Status@Category@DesignCategory@Severity@FileId@Module@ArgList@ClusterInfo@OldRtlId
+38cc6501@0@uninspected@Clock@Implementation@Info@0@"Parameterized_Shift_register"@"0:aclr#1:Parameterized_Shift_register#2:Parameterized_Shift_register.v#"@"0"@""
+d65e8655@0@uninspected@Clock@Implementation@Info@0@"Parameterized_Shift_register"@"0:aset#1:Parameterized_Shift_register#2:Parameterized_Shift_register.v#"@"0"@""
+21996527@1@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"Parameterized_Shift_register"@"0:Parameterized_Shift_register#1:Parameterized_Shift_register.v#"@"0"@""
+

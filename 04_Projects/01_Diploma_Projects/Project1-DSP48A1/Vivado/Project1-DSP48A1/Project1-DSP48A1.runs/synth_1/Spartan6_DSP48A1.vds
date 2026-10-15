@@ -1,0 +1,449 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Tue Mar 17 10:22:26 2026
+# Process ID: 50932
+# Current directory: E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Project1-DSP48A1/Project1-DSP48A1.runs/synth_1
+# Command line: vivado.exe -log Spartan6_DSP48A1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Spartan6_DSP48A1.tcl
+# Log file: E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Project1-DSP48A1/Project1-DSP48A1.runs/synth_1/Spartan6_DSP48A1.vds
+# Journal file: E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Project1-DSP48A1/Project1-DSP48A1.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source Spartan6_DSP48A1.tcl -notrace
+Command: synth_design -top Spartan6_DSP48A1 -part xc7a200tffg1156-3
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 52496 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 434.980 ; gain = 94.867
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Spartan6_DSP48A1' [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Spartan6_DSP48A1.v:1]
+	Parameter A0REG bound to: 0 - type: integer 
+	Parameter A1REG bound to: 1 - type: integer 
+	Parameter B0REG bound to: 0 - type: integer 
+	Parameter B1REG bound to: 1 - type: integer 
+	Parameter CREG bound to: 1 - type: integer 
+	Parameter DREG bound to: 1 - type: integer 
+	Parameter MREG bound to: 1 - type: integer 
+	Parameter PREG bound to: 1 - type: integer 
+	Parameter CARRYINREG bound to: 1 - type: integer 
+	Parameter CARRYOUTREG bound to: 1 - type: integer 
+	Parameter OPMODEREG bound to: 1 - type: integer 
+	Parameter CARRYINSEL bound to: OPMODE5 - type: string 
+	Parameter B_INPUT bound to: DIRECT - type: string 
+	Parameter RSTTYPE bound to: SYNC - type: string 
+INFO: [Synth 8-6157] synthesizing module 'pipe_reg' [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+	Parameter WIDTH bound to: 8 - type: integer 
+	Parameter REG bound to: 1 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'pipe_reg' (1#1) [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pipe_reg__parameterized0' [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+	Parameter WIDTH bound to: 18 - type: integer 
+	Parameter REG bound to: 0 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'pipe_reg__parameterized0' (1#1) [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pipe_reg__parameterized1' [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+	Parameter WIDTH bound to: 18 - type: integer 
+	Parameter REG bound to: 1 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'pipe_reg__parameterized1' (1#1) [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pipe_reg__parameterized2' [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+	Parameter WIDTH bound to: 48 - type: integer 
+	Parameter REG bound to: 1 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'pipe_reg__parameterized2' (1#1) [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pipe_reg__parameterized3' [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+	Parameter WIDTH bound to: 36 - type: integer 
+	Parameter REG bound to: 1 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'pipe_reg__parameterized3' (1#1) [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'pipe_reg__parameterized4' [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+	Parameter WIDTH bound to: 1 - type: integer 
+	Parameter REG bound to: 1 - type: integer 
+	Parameter rsttype bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'pipe_reg__parameterized4' (1#1) [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:1]
+INFO: [Synth 8-226] default block is never used [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Spartan6_DSP48A1.v:165]
+INFO: [Synth 8-226] default block is never used [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Spartan6_DSP48A1.v:175]
+INFO: [Synth 8-6155] done synthesizing module 'Spartan6_DSP48A1' (2#1) [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Spartan6_DSP48A1.v:1]
+WARNING: [Synth 8-3331] design pipe_reg__parameterized0 has unconnected port CLK
+WARNING: [Synth 8-3331] design pipe_reg__parameterized0 has unconnected port CE
+WARNING: [Synth 8-3331] design pipe_reg__parameterized0 has unconnected port rst
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port CARRYIN
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[17]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[16]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[15]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[14]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[13]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[12]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[11]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[10]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[9]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[8]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[7]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[6]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[5]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[4]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[3]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[2]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[1]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 489.898 ; gain = 149.785
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 489.898 ; gain = 149.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 489.898 ; gain = 149.785
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a200tffg1156-3
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Constraints_basys3.xdc]
+Finished Parsing XDC File [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Constraints_basys3.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Constraints_basys3.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Spartan6_DSP48A1_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Spartan6_DSP48A1_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 874.984 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 874.984 ; gain = 534.871
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a200tffg1156-3
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 874.984 ; gain = 534.871
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 874.984 ; gain = 534.871
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5818] HDL ADVISOR - The operator resource <adder> is shared. To prevent sharing consider applying a KEEP on the output of the operator [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Spartan6_DSP48A1.v:106]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 874.984 ; gain = 534.871
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     49 Bit       Adders := 2     
+	   2 Input     49 Bit       Adders := 1     
+	   3 Input     18 Bit       Adders := 1     
++---Registers : 
+	               48 Bit    Registers := 2     
+	               36 Bit    Registers := 1     
+	               18 Bit    Registers := 3     
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   4 Input     48 Bit        Muxes := 2     
+	   2 Input     48 Bit        Muxes := 1     
+	   2 Input     35 Bit        Muxes := 1     
+	   2 Input     18 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module Spartan6_DSP48A1 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     49 Bit       Adders := 2     
+	   2 Input     49 Bit       Adders := 1     
+	   3 Input     18 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     48 Bit        Muxes := 2     
+	   2 Input     48 Bit        Muxes := 1     
+	   2 Input     35 Bit        Muxes := 1     
+	   2 Input     18 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 1     
+Module pipe_reg 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
+Module pipe_reg__parameterized1 
+Detailed RTL Component Info : 
++---Registers : 
+	               18 Bit    Registers := 1     
+Module pipe_reg__parameterized2 
+Detailed RTL Component Info : 
++---Registers : 
+	               48 Bit    Registers := 1     
+Module pipe_reg__parameterized3 
+Detailed RTL Component Info : 
++---Registers : 
+	               36 Bit    Registers := 1     
+Module pipe_reg__parameterized4 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 740 (col length:100)
+BRAMs: 730 (col length: RAMB18 100 RAMB36 50)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+DSP Report: Generating DSP M_REG/reg_out_reg, operation Mode is: (C+A2*B2)'.
+DSP Report: register A1_REG/reg_out_reg is absorbed into DSP M_REG/reg_out_reg.
+DSP Report: register B1_REG/reg_out_reg is absorbed into DSP M_REG/reg_out_reg.
+DSP Report: register M_REG/reg_out_reg is absorbed into DSP M_REG/reg_out_reg.
+DSP Report: operator Mul_Out is absorbed into DSP M_REG/reg_out_reg.
+DSP Report: operator Mul_Out is absorbed into DSP M_REG/reg_out_reg.
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port CARRYIN
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[17]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[16]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[15]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[14]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[13]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[12]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[11]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[10]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[9]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[8]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[7]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[6]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[5]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[4]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[3]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[2]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[1]
+WARNING: [Synth 8-3331] design Spartan6_DSP48A1 has unconnected port BCIN[0]
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[16]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[15]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[14]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[13]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[12]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[11]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[10]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[9]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[8]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[7]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[6]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[5]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[4]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[3]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[2]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[1]) is unused and will be removed from module Spartan6_DSP48A1.
+WARNING: [Synth 8-3332] Sequential element (A1_REG/reg_out_reg[0]) is unused and will be removed from module Spartan6_DSP48A1.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:31 . Memory (MB): peak = 874.984 ; gain = 534.871
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping  Report (see note below)
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name      | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Spartan6_DSP48A1 | (C+A2*B2)'  | 18     | 17     | 35     | -      | 36     | 1    | 1    | 0    | -    | -     | 0    | 1    | 
++-----------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 910.430 ; gain = 570.316
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 921.199 ; gain = 581.086
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5842] Cannot pack DSP OPMODE registers because of constant '1' value. Packing the registers will cause simulation mismatch at initial cycle [E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/pipe_reg.v:17]
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 922.566 ; gain = 582.453
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:54 ; elapsed = 00:00:59 . Memory (MB): peak = 922.566 ; gain = 582.453
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:54 ; elapsed = 00:00:59 . Memory (MB): peak = 922.566 ; gain = 582.453
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:54 ; elapsed = 00:00:59 . Memory (MB): peak = 922.566 ; gain = 582.453
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:54 ; elapsed = 00:00:59 . Memory (MB): peak = 922.566 ; gain = 582.453
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:54 ; elapsed = 00:00:59 . Memory (MB): peak = 922.566 ; gain = 582.453
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:54 ; elapsed = 00:00:59 . Memory (MB): peak = 922.566 ; gain = 582.453
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     1|
+|2     |CARRY4    |    44|
+|3     |DSP48E1_1 |     1|
+|4     |LUT1      |     1|
+|5     |LUT3      |    84|
+|6     |LUT4      |    13|
+|7     |LUT5      |    96|
+|8     |LUT6      |    85|
+|9     |FDRE      |   143|
+|10    |IBUF      |   175|
+|11    |OBUF      |   152|
++------+----------+------+
+
+Report Instance Areas: 
++------+-------------+---------------------------+------+
+|      |Instance     |Module                     |Cells |
++------+-------------+---------------------------+------+
+|1     |top          |                           |   795|
+|2     |  A1_REG     |pipe_reg__parameterized1   |     1|
+|3     |  B1_REG     |pipe_reg__parameterized1_0 |    18|
+|4     |  CYI        |pipe_reg__parameterized4   |     2|
+|5     |  CYO        |pipe_reg__parameterized4_1 |     1|
+|6     |  C_REG      |pipe_reg__parameterized2   |    48|
+|7     |  D_REG      |pipe_reg__parameterized1_2 |    23|
+|8     |  M_REG      |pipe_reg__parameterized3   |     1|
+|9     |  OPMODE_REG |pipe_reg                   |   324|
+|10    |  P_REG      |pipe_reg__parameterized2_3 |    48|
++------+-------------+---------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:54 ; elapsed = 00:00:59 . Memory (MB): peak = 922.566 ; gain = 582.453
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 36 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:33 ; elapsed = 00:00:42 . Memory (MB): peak = 922.566 ; gain = 197.367
+Synthesis Optimization Complete : Time (s): cpu = 00:00:54 ; elapsed = 00:00:59 . Memory (MB): peak = 922.566 ; gain = 582.453
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 220 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+30 Infos, 58 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:58 ; elapsed = 00:01:03 . Memory (MB): peak = 922.566 ; gain = 594.938
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'E:/Digital_IC_Design_Doploma_By_Kareem_W/Project1-DSP48A1/Vivado/Project1-DSP48A1/Project1-DSP48A1.runs/synth_1/Spartan6_DSP48A1.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file Spartan6_DSP48A1_utilization_synth.rpt -pb Spartan6_DSP48A1_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.221 . Memory (MB): peak = 922.566 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Tue Mar 17 10:23:38 2026...

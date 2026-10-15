@@ -1,0 +1,43 @@
+================================================================================
+== Profile: REAL-TIME, CPU-freq = 0.00 GHz
+                                                          Calls Real-Time  Parent 
+                                                                   (secs) fraction
+
+    <zixl_543IiP35>~_zixl                                                1 5612703118.0 (100.0%)
+  zixl_z57-ZAiL~_zixl                                                    1 5612703118.0         
+    zixl_iSe2-4IPr155~_zixl                                              1 2587040700.0 ( 46.1%)
+      zixl_tP42-1eAyPIA2iPL~_zixl                                        1 1835747551.0 ( 71.0%)
+        zixl_tP42-ZAiL~_zixl                                             1 1461904703.0 ( 79.6%)
+          zixl_bgV-NIAL5eA2iPL~_zixl                                     1 200399299.0 ( 13.7%)
+            zixl_V91rdrP41 [R]~_zixl                                    21 44900365.0 ( 22.4%)
+            zixl_iSe2-2IAL5eA21-tePq~_zixl                               1 34822144.0 ( 17.4%)
+              zixl_2IAL5eA2iLq~_zixl                                     1 26951029.0 ( 77.4%)
+                zixl_2IAL5eA21-tePq~_zixl                                1 11423398.0 ( 42.4%)
+                <zixl_I152>~_zixl                                          15479118.0 ( 57.4%)
+              <zixl_I152>~_zixl                                            7871115.0 ( 22.6%)
+            <zixl_I152>~_zixl                                              120676790.0 ( 60.2%)
+          zixl_eiL2-4I1-1eAy-rAeeyAr8~_zixl                             11 170767843.0 ( 11.7%)
+            zixl_V91rdrP41 [E]~_zixl                                     5 13980106.0 (  8.2%)
+            <zixl_I152>~_zixl                                              156787737.0 ( 91.8%)
+          <zixl_I152>~_zixl                                                1089213699.0 ( 74.5%)
+        <zixl_I152>~_zixl                                                  373842848.0 ( 20.4%)
+      zixl_bgV-I152PI1-UPI8-ZA44iLq~_zixl                                1 303099264.0 ( 11.7%)
+      zixl_5At1-tP42-SA2A~_zixl                                          1 29792368.0 (  1.2%)
+        zixl_iSe2-5At1~_zixl                                             1 29771590.0 ( 99.9%)
+          zixl_42-5At1~_zixl                                             1 9125314.0 ( 30.7%)
+          zixl_iSe2-32q-5At1~_zixl                                       1 8212192.0 ( 27.6%)
+          zixl_4rSy-5At1-iL21IZ1SiA21~_zixl                              1 3105316.0 ( 10.4%)
+          <zixl_I152>~_zixl                                                9328768.0 ( 31.3%)
+      <zixl_I152>~_zixl                                                    404850798.0 ( 15.6%)
+    <zixl_I152>~_zixl                                                      3025602466.0 ( 53.9%)
+
+    zixl_eiL2-4I1-1eAy-rAeeyAr8~_zixl                                    5 13980106.0 ( 23.7%)
+    zixl_bgV-NIAL5eA2iPL~_zixl                                          21 44900365.0 ( 76.3%)
+  zixl_V91rdrP41~_zixl                                                  26 58880471.0         
+
+
+================================================================================
+== Profile: PEAK-MEMORY, CPU-freq = 0.00 GHz
+                                                          Calls   Peak-Mb         
+                                                                                  
+

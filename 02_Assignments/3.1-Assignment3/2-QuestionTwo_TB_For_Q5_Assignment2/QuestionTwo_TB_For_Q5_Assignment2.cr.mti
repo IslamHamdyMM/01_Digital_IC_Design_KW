@@ -1,0 +1,29 @@
+E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/QuestionTwo_TB_For_Q5_Assignment2/Q5_B_DFF.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/QuestionTwo_TB_For_Q5_Assignment2/Q5_B_DFF.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module D_FF
+
+Top level modules:
+	D_FF
+
+} {} {}} E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/QuestionTwo_TB_For_Q5_Assignment2/Q5_C_FF.v {1 {vlog -work work -vopt -stats=none {E:\Digital_IC_Design_Doploma_By_Kareem_W\Week3\Assignment3\QuestionTwo_TB_For_Q5_Assignment2\Q5_C_FF.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module FlipFlop
+
+Top level modules:
+	FlipFlop
+
+} {} {}} E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/QuestionTwo_TB_For_Q5_Assignment2/Testbench_1.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/QuestionTwo_TB_For_Q5_Assignment2/Testbench_1.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Testbench_1
+
+Top level modules:
+	Testbench_1
+
+} {} {}} E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/QuestionTwo_TB_For_Q5_Assignment2/Q5_A_TFF.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/QuestionTwo_TB_For_Q5_Assignment2/Q5_A_TFF.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module T_FF
+
+Top level modules:
+	T_FF
+
+} {} {}}

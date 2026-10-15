@@ -1,0 +1,13 @@
+{E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/New folder/Monitor_Serial_Bit_Stream.v} {0 {vlog -work work -vopt -stats=none {E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/New folder/Monitor_Serial_Bit_Stream.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Monitor_Serial_Bit_Stream
+** Error: E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/New folder/Monitor_Serial_Bit_Stream.v(51): Register is illegal in left-hand side of continuous assignment
+
+} {4.0 5.0} {}} {E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/New folder/Monitor_Serial_Bit_Stream_tb.v} {1 {vlog -work work -vopt -stats=none {E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4/New folder/Monitor_Serial_Bit_Stream_tb.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Monitor_Serial_Bit_Stream_tb
+
+Top level modules:
+	Monitor_Serial_Bit_Stream_tb
+
+} {} {}}

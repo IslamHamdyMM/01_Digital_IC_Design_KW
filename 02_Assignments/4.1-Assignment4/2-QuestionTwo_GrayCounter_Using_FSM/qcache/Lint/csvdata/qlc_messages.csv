@@ -1,0 +1,4 @@
+Index@CheckId@Status@Category@DesignCategory@Severity@FileId@Module@ArgList@ClusterInfo@OldRtlId
+be8e76a3@0@uninspected@Clock@Implementation@Info@0@"Gray_Counter_FSM"@"0:rst#1:Gray_Counter_FSM#2:Gray_Counter_FSM.V#"@"0"@""
+cdd8a16a@1@uninspected@Rtl Design Style@Rtl Design Style@Info@0@"Gray_Counter_FSM"@"0:Gray_Counter_FSM#1:Gray_Counter_FSM.V#"@"0"@""
+

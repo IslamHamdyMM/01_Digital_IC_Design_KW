@@ -1,0 +1,153 @@
+# 
+# Questa Static Verification System
+# Version 2021.1 4558100 win64 28-Jan-2021
+
+log created Thu Feb 19 13:34:47 2026 by scs 2492022 on Islam-Hamdy
+
+
+# 
+# Questa Static Verification System
+# Version 2021.1 4558100 win64 28-Jan-2021
+
+log created Thu Feb 19 13:34:40 2026 by scs 2492022 on Islam-Hamdy
+
+
+Command: netlist elaborate
+Command arguments:
+    -zdb
+      E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/qcache/DB/zdb_16
+    -tool lint
+    -d Four_bit_Ripple_counter
+    -L work
+
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False)
+
+
+## Elaborating Design...
+Reading MTI mapping for library mapping
+Writing all MTI mappings to vmap output ...
+
+Top level modules:
+	Four_bit_Ripple_counter
+
+Analyzing design...
+-- Loading module z0in_work.Four_bit_Ripple_counter
+
+Performing 103 Lint Checks
+=============================
+
+Lint Stage 1 of 5 - Pre Design Elaboration (4 checks)
+------------------------------------------------------
+-- Loading module z0in_work.D_FF
+Optimizing 2 design-units (inlining 0/5 module instances):
+-- Optimizing module z0in_work.D_FF(fast)
+Lint Stage-1 100% complete [Total Progress -   7%]
+
+Lint Stage 2 of 5 - Design Elaboration (66 checks)
+---------------------------------------------------
+-- Optimizing module z0in_work.Four_bit_Ripple_counter(fast)
+Lint Stage-2  50% complete (1 out of 2 modules checked) [Total Progress -  14%]
+Optimized design name is zi_opt_def_2098167676_1
+Lint Stage-2 100% complete (2 out of 2 modules checked) [Total Progress -  23%]
+End of log Thu Feb 19 13:34:42 2026
+
+
+# 
+# Questa Static Verification System
+# Version 2021.1 4558100 win64 28-Jan-2021
+
+log created Thu Feb 19 13:34:42 2026 by scs 2492022 on Islam-Hamdy
+
+
+Command: netlist create
+Command arguments:
+    -zdb
+      E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/qcache/DB/zdb_16
+    -tool lint
+    -d Four_bit_Ripple_counter
+    -L work
+
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False)
+
+
+## Synthesizing netlist...
+
+Lint Stage 3 of 5 - Post Design Elaboration (17 checks)
+--------------------------------------------------------
+Lint Stage-3  24% complete [Total Progress -  27%]
+Lint Stage-3  47% complete [Total Progress -  29%]
+Lint Stage-3  71% complete [Total Progress -  32%]
+Lint Stage-3  94% complete [Total Progress -  34%]
+Lint Stage-3 100% complete [Total Progress -  35%]
+Analyzing designs.
+Elaborating module 'D_FF'.
+Elaborating module 'Four_bit_Ripple_counter'.
+
+Lint Stage 4 of 5 - Design Synthesis (1 checks)
+------------------------------------------------
+Lint Stage-4 100% complete [Total Progress -  75%]
+
+Lint Stage 5 of 5 - Post Design Synthesis (15 checks)
+------------------------------------------------------
+Lint Stage-5  20% complete [Total Progress -  88%]
+Lint Stage-5  40% complete [Total Progress -  91%]
+Lint Stage-5  60% complete [Total Progress -  94%]
+Lint Stage-5  80% complete [Total Progress -  97%]
+Lint Stage-5 100% complete [Total Progress - 100%]
+
+Lint Checking Completed
+##Time Taken (Synthesis) = 249.000000 ticks = 0.249000 secs
+
+End of log Thu Feb 19 13:34:43 2026
+
+
+# Reading design database from E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/qcache/LINT/CACHE...completed (0.001 (s)).
+End of log Thu Feb 19 13:34:44 2026
+
+
+# 
+# Questa Static Verification System
+# Version 2021.1 4558100 win64 28-Jan-2021
+
+log created Thu Feb 19 13:34:44 2026 by scs 2492022 on Islam-Hamdy
+
+
+Questa Debug flags:
+ 4300:  lint_gui_mode        (Default False)
+
+
+## Applying Lint Waivers...
+Final Process Statistics: Max memory 217MB, CPU time 2s, Total time 5s
+End of log Thu Feb 19 13:34:45 2026
+
+
+Result Summary
+-----------------------------------------------------------
+Error (0)
+-----------------------------------------------------------
+
+-----------------------------------------------------------
+Warning (0)
+-----------------------------------------------------------
+
+-----------------------------------------------------------
+Info (6)
+-----------------------------------------------------------
+  re_entrant_output                       :4
+  multi_ports_in_single_line              :2
+
+-----------------------------------------------------------
+Resolved (0)
+-----------------------------------------------------------
+
+# Generating Debug Information...
+
+=================================================================
+To view results in batch
+  E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/lint.rpt
+
+To view results in GUI (Beta Version) 
+  qverify E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/4-QuestionFour_4_bit_Ripple_counter/lint.db
+=================================================================

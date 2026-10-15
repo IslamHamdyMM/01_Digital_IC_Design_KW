@@ -1,0 +1,34 @@
+>1
+>2
+7
+0:14:BCD_up_counter
+1:4:work
+2:106:E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3/3-QuestionThree_BCD_up_counter/BCD_up_counter.v
+3:3:CLK
+4:13:Clk_div10_out
+5:3:Rst
+6:14:toggle_counter
+<2
+>3
+2
+0:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+1:123:10 "scalar[3:0]" "<zin_internal>" 0 4 1 7 "integer[3:0]" "<zin_internal>" 0 10 32 3 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+<3
+>4
+b1f2l1.26t0;
+<4
+>5
+b4@3l3knt0;
+@4l4knt0;
+@5l3knt0;
+@6l6knt1;
+<5
+>6
+b3@3x1t0;
+@5x3t0;
+@4d1x2t0;
+<6
+>7
+c0
+<7
+<1

@@ -1,0 +1,36 @@
+>1
+>2
+7
+0:12:rom_8x4_sync
+1:4:work
+2:116:E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/Assignment4_Extra/4-QuestionFour_a_4x4_Synchronous_ROM/rom_8x4_sync.v
+3:7:Address
+4:3:clk
+5:8:data_out
+6:3:rst
+<2
+>3
+3
+0:123:10 "scalar[2:0]" "<zin_internal>" 0 4 1 7 "integer[2:0]" "<zin_internal>" 0 10 32 2 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+1:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+2:123:10 "scalar[3:0]" "<zin_internal>" 0 4 1 7 "integer[3:0]" "<zin_internal>" 0 10 32 3 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+<3
+>4
+b1f2l1.26t0;
+<4
+>5
+b4@3l2knt0;
+@4l3knt1;
+@5l4knt2;
+@6l3knt1;
+<5
+>6
+b4@3x1t0;
+@4x2t1;
+@6x4t1;
+@5d1x3t2;
+<6
+>7
+c0
+<7
+<1

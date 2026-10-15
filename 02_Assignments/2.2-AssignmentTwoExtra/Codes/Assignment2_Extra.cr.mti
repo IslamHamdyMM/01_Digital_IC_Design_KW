@@ -1,0 +1,36 @@
+{E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/TwoToOneMUX_NAND.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/TwoToOneMUX_NAND.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module TwoToOneMUX_NAND
+
+Top level modules:
+	TwoToOneMUX_NAND
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/OneToFourDemultiplexer.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/OneToFourDemultiplexer.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module OneToFourDemultiplexer
+
+Top level modules:
+	OneToFourDemultiplexer
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/TwoToOneMUX_TB.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/TwoToOneMUX_TB.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module MUX_TB
+
+Top level modules:
+	MUX_TB
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/OneToFourDemultiplexer_TB.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/OneToFourDemultiplexer_TB.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Demax_TB
+
+Top level modules:
+	Demax_TB
+
+} {} {}} {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/Encoding.v} {1 {vlog -work work -vopt -stats=none {E:/Digital IC Design Doploma By Kareem W/WeekTwo/Assignment2_Extra/Codes/Encoding.v}
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module Encoding
+
+Top level modules:
+	Encoding
+
+} {} {}}

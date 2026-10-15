@@ -1,0 +1,31 @@
+>8
+v366
+t25
+c26
+#8 p1302 @zi_oper_13_o1_2*i7
+#0 p0 @zi_latch_o2_i2_3*i1
+#1 p179 @zi_dff_o2_i2_5*i1_i2_3*i1
+#2 p454 @zi_mux_o2_i1_2*i2
+#3 p616 @zi_const_2'b0_o2
+#4 p740 @zi_oper_16_o1_2*i2
+#5 p896 @zi_const_7'h28_o7
+#6 p1022 @zi_oper_10_o1_2*i7
+#7 p1178 @zi_const_2'b1_o2
+#9 p1458 @zi_oper_10_o1_2*i8
+#10 p1614 @zi_oper_25_o1_2*i1
+#11 p1761 @zi_const_2'h2_o2
+#12 p1886 @zi_const_24'b0_o24
+#13 p2015 @zi_oper_32_o32_i24_i8
+#14 p2190 @zi_const_0_o32
+#15 p2311 @zi_oper_14_o1_2*i32
+#16 p2470 @zi_oper_12_o1_2*i8
+#17 p2627 @zi_oper_29_o1_2*i1
+#18 p2774 @zi_oper_24_o1_i1
+#19 p2906 @zi_oper_31_o1_3*i1
+#20 p3065 @zi_mux_o1_3*i1
+#21 p3215 @zi_oper_14_o1_2*i2
+#22 p3372 @zi_const_1'b1_o1
+#23 p3494 @zi_const_1'b0_o1
+#24 p3616 @zi_assign_o1_i1
+#25 p3744 @Control_Unit
+<8

@@ -1,0 +1,24 @@
+====================================================================================================
+Lint Status History Report
+Questa Lint  Version 2021.1 4558100 win64 28-Jan-2021
+
+Timestamp            : Thu Feb 19 15:00:20 2026
+Description          : Report listing applied statuses with their corresponding violations
+
+Sections:
+   Section 1 : Status Update Directives with Applied Results
+   Section 2 : Unused Status Update Directives
+====================================================================================================
+
+
+====================================================================================================
+Section 1  : Status Update Directives with Applied Results
+====================================================================================================
+<none>
+
+
+====================================================================================================
+Section 2  : Unused Status Update Directives
+====================================================================================================
+lint report item -status waived -check multi_ports_in_single_line -arg module=D_FF -arg file=D_FF.v [Back reference: Applied from UI]
+

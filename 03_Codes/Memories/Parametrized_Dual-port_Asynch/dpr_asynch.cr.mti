@@ -1,0 +1,8 @@
+E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/SessionCodes/Memories/Parametrized_Dual-port_Asynch/dpr_asynch.v {1 {vlog -work work -vopt -stats=none E:/Digital_IC_Design_Doploma_By_Kareem_W/Week4/SessionCodes/Memories/Parametrized_Dual-port_Asynch/dpr_asynch.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module dpr_asynch
+
+Top level modules:
+	dpr_asynch
+
+} {} {}}

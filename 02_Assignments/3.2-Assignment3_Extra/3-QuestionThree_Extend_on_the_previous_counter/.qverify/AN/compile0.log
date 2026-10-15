@@ -1,0 +1,9 @@
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+Start time: 22:12:26 on Feb 20,2026
+vlog E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/3-QuestionThree_Extend_on_the_previous_counter/Clock_Division_Counter.v -work work 
+-- Compiling module Clock_Division_Counter
+
+Top level modules:
+	Clock_Division_Counter
+End time: 22:12:26 on Feb 20,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

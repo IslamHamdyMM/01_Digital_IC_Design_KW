@@ -1,0 +1,19 @@
+<LayoutInfo version="1" CurrentRTLLayout="Default">
+ <Layout Name="Default" Type="IDE_pref">
+  <dockareas left="300" right="450" bottom="243" top="0"/>
+  <taborder left="zinflownavigator+zincdcdutview+" right="zinlintMsgSummaryView+" bottom="transcript+zinmsgviewer+zinlintMsgView+zinlintDesignMetricsView+zinlintDesignInfoView+zinlintMsgStatusHistoryView+zinlintMsgDashboardView+"/>
+  <activetab left="zincdcdutview" right="zinlintMsgSummaryView" bottom="zinlintMsgView" activewindow="zinlintMsgView"/>
+  <window title="Flow Navigator" x="0" undocked="0" dock_location="left" y="0" visible="1" type="zinflownavigator"/>
+  <window title="Design" x="0" undocked="0" dock_location="left" y="0" visible="1" type="zincdcdutview"/>
+  <window title="Lint Summary" x="0" undocked="0" dock_location="right" y="0" visible="1" type="zinlintMsgSummaryView"/>
+  <window x="0" undocked="0" dock_location="bottom" y="0" visible="1" type="transcript"/>
+  <window title="Message Viewer" x="0" undocked="0" dock_location="bottom" y="0" visible="1" type="zinmsgviewer"/>
+  <window title="Lint Checks" x="0" undocked="0" dock_location="bottom" y="0" visible="1" type="zinlintMsgView"/>
+  <window title="Design Metrics" x="0" undocked="0" dock_location="bottom" y="0" visible="1" type="zinlintDesignMetricsView"/>
+  <window title="Design Information" x="0" undocked="0" dock_location="bottom" y="0" visible="1" type="zinlintDesignInfoView"/>
+  <window title="Status History" x="0" undocked="0" dock_location="bottom" y="0" visible="1" type="zinlintMsgStatusHistoryView"/>
+  <window title="Lint Dashboard" x="0" undocked="0" dock_location="bottom" y="0" visible="1" type="zinlintMsgDashboardView"/>
+  <window x="-1" height="1013" undocked="0" y="-9" visible="1" type="rtl" width="1920"/>
+  <window x="0" undocked="0" dock_location="center" y="0" visible="1" type="source"/>
+ </Layout>
+</LayoutInfo>

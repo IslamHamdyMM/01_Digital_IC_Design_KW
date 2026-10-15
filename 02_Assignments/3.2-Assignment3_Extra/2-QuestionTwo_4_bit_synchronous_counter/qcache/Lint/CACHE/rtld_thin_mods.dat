@@ -1,0 +1,32 @@
+>1
+>2
+6
+0:28:Four_bit_synchronous_counter
+1:4:work
+2:135:E:/Digital_IC_Design_Doploma_By_Kareem_W/Week3/Assignment3_Extra/2-QuestionTwo_4_bit_synchronous_counter/Four_bit_synchronous_counter.v
+3:3:clk
+4:3:out
+5:4:setn
+<2
+>3
+2
+0:37:7 "scalar" "<zin_internal>" 0 0 1 0 0
+1:123:10 "scalar[3:0]" "<zin_internal>" 0 4 1 7 "integer[3:0]" "<zin_internal>" 0 10 32 3 0 7 "scalar" "<zin_internal>" 0 0 1 0 0
+<3
+>4
+b1f2l1.15t0;
+<4
+>5
+b3@3l3knt0;
+@4l4knt1;
+@5l3knt0;
+<5
+>6
+b3@3x1t0;
+@5x3t0;
+@4d1x2t1;
+<6
+>7
+c0
+<7
+<1
